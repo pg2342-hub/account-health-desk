@@ -4,10 +4,58 @@
  "accounts": 8,
  "checked": 160,
  "sent_to_claude": 85,
- "cost_usd_all_runs": 0.68,
+ "cost_usd_all_runs": 2.03,
  "runs": [
   {
    "run": 1,
+   "right": 159,
+   "of": 160,
+   "wrong": [
+    {
+     "account": "a6",
+     "day": "2026-07-17",
+     "said": "internal_fault",
+     "truth": [
+      "normal",
+      "real_surge"
+     ],
+     "route": "person"
+    }
+   ],
+   "filed_by_mistake": 0,
+   "faults_missed": 0,
+   "cause_named": 28,
+   "cause_of": 28,
+   "tickets": 13,
+   "held": 26,
+   "to_person": 3
+  },
+  {
+   "run": 2,
+   "right": 159,
+   "of": 160,
+   "wrong": [
+    {
+     "account": "a6",
+     "day": "2026-07-17",
+     "said": "internal_fault",
+     "truth": [
+      "normal",
+      "real_surge"
+     ],
+     "route": "person"
+    }
+   ],
+   "filed_by_mistake": 0,
+   "faults_missed": 0,
+   "cause_named": 28,
+   "cause_of": 28,
+   "tickets": 13,
+   "held": 26,
+   "to_person": 3
+  },
+  {
+   "run": 3,
    "right": 159,
    "of": 160,
    "wrong": [
