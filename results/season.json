@@ -111,7 +111,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -123,7 +123,7 @@
      },
      "web.dismissed": {
       "now": 10,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -135,7 +135,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -153,7 +153,7 @@
      },
      "social.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -165,7 +165,7 @@
      },
      "social.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -195,7 +195,7 @@
      },
      "ads.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -207,7 +207,7 @@
      },
      "ads.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -225,13 +225,13 @@
      },
      "customer.logins_5d": {
       "now": 17,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 3,
-      "usual": 4,
+      "usual": 3,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -285,7 +285,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -297,7 +297,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -327,7 +327,7 @@
      },
      "social.confirmed": {
       "now": 90,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -339,7 +339,7 @@
      },
      "social.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -369,7 +369,7 @@
      },
      "ads.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -381,7 +381,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -399,13 +399,13 @@
      },
      "customer.logins_5d": {
       "now": 9,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 5,
-      "usual": 4,
+      "usual": 6,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -459,7 +459,7 @@
      },
      "web.confirmed": {
       "now": 96,
-      "usual": 95,
+      "usual": 87,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -471,7 +471,7 @@
      },
      "web.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -483,7 +483,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -501,7 +501,7 @@
      },
      "social.confirmed": {
       "now": 91,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -543,7 +543,7 @@
      },
      "ads.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -573,7 +573,7 @@
      },
      "customer.logins_5d": {
       "now": 14,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -649,7 +649,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -703,7 +703,7 @@
      },
      "social.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -745,7 +745,7 @@
      },
      "ads.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -763,7 +763,7 @@
      },
      "customer.logins_5d": {
       "now": 11,
-      "usual": 15,
+      "usual": 17,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -805,7 +805,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -823,7 +823,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -835,7 +835,7 @@
      },
      "web.dismissed": {
       "now": 17,
-      "usual": 5,
+      "usual": 2,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -865,7 +865,7 @@
      },
      "social.confirmed": {
       "now": 96,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -877,7 +877,7 @@
      },
      "social.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -889,7 +889,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -943,7 +943,7 @@
      },
      "customer.waiting": {
       "now": 4,
-      "usual": 4,
+      "usual": 6,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -997,7 +997,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -1009,7 +1009,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -1039,7 +1039,7 @@
      },
      "social.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -1051,7 +1051,7 @@
      },
      "social.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -1117,7 +1117,7 @@
      },
      "customer.waiting": {
       "now": 1,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -1153,7 +1153,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -1171,7 +1171,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -1183,7 +1183,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -1213,7 +1213,7 @@
      },
      "social.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -1225,7 +1225,7 @@
      },
      "social.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -1237,7 +1237,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -1267,7 +1267,7 @@
      },
      "ads.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -1285,13 +1285,13 @@
      },
      "customer.logins_5d": {
       "now": 18,
-      "usual": 15,
+      "usual": 17,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 2,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -1344,7 +1344,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -1362,7 +1362,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -1386,7 +1386,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -1404,7 +1404,7 @@
      },
      "social.confirmed": {
       "now": 96,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -1416,7 +1416,7 @@
      },
      "social.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -1458,7 +1458,7 @@
      },
      "ads.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -1476,7 +1476,7 @@
      },
      "customer.logins_5d": {
       "now": 15,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -1566,7 +1566,7 @@
      },
      "web.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -1596,7 +1596,7 @@
      },
      "social.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -1608,7 +1608,7 @@
      },
      "social.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -1638,7 +1638,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -1650,7 +1650,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -1668,7 +1668,7 @@
      },
      "customer.logins_5d": {
       "now": 13,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -1728,7 +1728,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -1740,7 +1740,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -1752,7 +1752,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -1770,7 +1770,7 @@
      },
      "social.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -1812,7 +1812,7 @@
      },
      "ads.confirmed": {
       "now": 89,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -1824,7 +1824,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -1842,13 +1842,13 @@
      },
      "customer.logins_5d": {
       "now": 19,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 3,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -1902,7 +1902,7 @@
      },
      "web.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -1926,7 +1926,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -1944,7 +1944,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -1986,7 +1986,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -1998,7 +1998,7 @@
      },
      "ads.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -2016,7 +2016,7 @@
      },
      "customer.logins_5d": {
       "now": 19,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -2058,7 +2058,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -2076,7 +2076,7 @@
      },
      "web.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -2088,7 +2088,7 @@
      },
      "web.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -2118,7 +2118,7 @@
      },
      "social.confirmed": {
       "now": 99,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -2130,7 +2130,7 @@
      },
      "social.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -2172,7 +2172,7 @@
      },
      "ads.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -2196,7 +2196,7 @@
      },
      "customer.waiting": {
       "now": 7,
-      "usual": 4,
+      "usual": 3,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -2316,7 +2316,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -2334,7 +2334,7 @@
      },
      "ads.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -2346,7 +2346,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -2364,13 +2364,13 @@
      },
      "customer.logins_5d": {
       "now": 17,
-      "usual": 15,
+      "usual": 18,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 4,
-      "usual": 4,
+      "usual": 6,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -2450,7 +2450,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -2462,7 +2462,7 @@
      },
      "web.dismissed": {
       "now": 10,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -2492,7 +2492,7 @@
      },
      "social.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -2504,7 +2504,7 @@
      },
      "social.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -2534,7 +2534,7 @@
      },
      "ads.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -2623,7 +2623,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -2653,7 +2653,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 10,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -2707,7 +2707,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -2755,7 +2755,7 @@
      },
      "customer.logins_5d": {
       "now": 12,
-      "usual": 15,
+      "usual": 18,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -2832,7 +2832,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -2844,7 +2844,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 2,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -2856,7 +2856,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -2874,7 +2874,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -2898,7 +2898,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -2916,7 +2916,7 @@
      },
      "ads.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -2928,7 +2928,7 @@
      },
      "ads.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -2946,7 +2946,7 @@
      },
      "customer.logins_5d": {
       "now": 21,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -3024,7 +3024,7 @@
      },
      "web.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -3066,7 +3066,7 @@
      },
      "social.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -3078,7 +3078,7 @@
      },
      "social.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -3108,7 +3108,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -3120,7 +3120,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -3194,7 +3194,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -3212,7 +3212,7 @@
      },
      "web.confirmed": {
       "now": 86,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -3224,7 +3224,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -3236,7 +3236,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -3254,7 +3254,7 @@
      },
      "social.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -3296,7 +3296,7 @@
      },
      "ads.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -3332,7 +3332,7 @@
      },
      "customer.waiting": {
       "now": 7,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -3386,7 +3386,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -3398,7 +3398,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -3428,7 +3428,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -3470,7 +3470,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -3482,7 +3482,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -3500,7 +3500,7 @@
      },
      "customer.logins_5d": {
       "now": 13,
-      "usual": 15,
+      "usual": 17,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -3542,7 +3542,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -3560,7 +3560,7 @@
      },
      "web.confirmed": {
       "now": 67,
-      "usual": 95,
+      "usual": 97,
       "unusual": true,
       "unit": "% of takedowns filed"
      },
@@ -3572,7 +3572,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 9,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -3584,7 +3584,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -3626,7 +3626,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -3644,7 +3644,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -3732,7 +3732,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 84,
       "unusual": false,
       "unit": "%"
      },
@@ -3750,7 +3750,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -3762,7 +3762,7 @@
      },
      "web.dismissed": {
       "now": 12,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -3792,7 +3792,7 @@
      },
      "social.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -3816,7 +3816,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -3834,7 +3834,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -3846,7 +3846,7 @@
      },
      "ads.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -3864,7 +3864,7 @@
      },
      "customer.logins_5d": {
       "now": 15,
-      "usual": 15,
+      "usual": 17,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -3906,7 +3906,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -3924,7 +3924,7 @@
      },
      "web.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -3936,7 +3936,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 9,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -3966,7 +3966,7 @@
      },
      "social.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -3978,7 +3978,7 @@
      },
      "social.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -3990,7 +3990,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -4008,7 +4008,7 @@
      },
      "ads.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -4080,7 +4080,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -4110,7 +4110,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 10,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -4194,7 +4194,7 @@
      },
      "ads.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -4212,13 +4212,13 @@
      },
      "customer.logins_5d": {
       "now": 14,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 2,
-      "usual": 4,
+      "usual": 2,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -4272,7 +4272,7 @@
      },
      "web.confirmed": {
       "now": 73,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -4284,7 +4284,7 @@
      },
      "web.dismissed": {
       "now": 21,
-      "usual": 5,
+      "usual": 0,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -4296,7 +4296,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -4314,7 +4314,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -4338,7 +4338,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -4368,7 +4368,7 @@
      },
      "ads.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -4386,7 +4386,7 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -4446,7 +4446,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -4458,7 +4458,7 @@
      },
      "web.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -4488,7 +4488,7 @@
      },
      "social.confirmed": {
       "now": 86,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -4500,7 +4500,7 @@
      },
      "social.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -4530,7 +4530,7 @@
      },
      "ads.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -4560,7 +4560,7 @@
      },
      "customer.logins_5d": {
       "now": 19,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -4638,7 +4638,7 @@
      },
      "web.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -4650,7 +4650,7 @@
      },
      "web.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -4662,7 +4662,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -4680,7 +4680,7 @@
      },
      "social.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -4692,7 +4692,7 @@
      },
      "social.dismissed": {
       "now": 9,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -4734,7 +4734,7 @@
      },
      "ads.dismissed": {
       "now": 10,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -4752,13 +4752,13 @@
      },
      "customer.logins_5d": {
       "now": 15,
-      "usual": 15,
+      "usual": 12,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 5,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -4810,7 +4810,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -4840,7 +4840,7 @@
      },
      "web.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -4870,7 +4870,7 @@
      },
      "social.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -4894,7 +4894,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -4912,7 +4912,7 @@
      },
      "ads.confirmed": {
       "now": 85,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -4924,7 +4924,7 @@
      },
      "ads.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -4942,7 +4942,7 @@
      },
      "customer.logins_5d": {
       "now": 18,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -5018,7 +5018,7 @@
      },
      "web.confirmed": {
       "now": 84,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -5030,7 +5030,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -5042,7 +5042,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -5084,7 +5084,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -5102,7 +5102,7 @@
      },
      "ads.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -5132,7 +5132,7 @@
      },
      "customer.logins_5d": {
       "now": 14,
-      "usual": 15,
+      "usual": 17,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -5190,7 +5190,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 84,
       "unusual": false,
       "unit": "%"
      },
@@ -5208,7 +5208,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -5220,7 +5220,7 @@
      },
      "web.dismissed": {
       "now": 12,
-      "usual": 5,
+      "usual": 10,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -5250,7 +5250,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -5262,7 +5262,7 @@
      },
      "social.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -5274,7 +5274,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -5322,7 +5322,7 @@
      },
      "customer.logins_5d": {
       "now": 13,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -5364,7 +5364,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -5382,7 +5382,7 @@
      },
      "web.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 99,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -5394,7 +5394,7 @@
      },
      "web.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -5424,7 +5424,7 @@
      },
      "social.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -5436,7 +5436,7 @@
      },
      "social.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -5448,7 +5448,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -5466,7 +5466,7 @@
      },
      "ads.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -5496,7 +5496,7 @@
      },
      "customer.logins_5d": {
       "now": 18,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -5603,7 +5603,7 @@
      },
      "web.dismissed": {
       "now": 20,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -5645,7 +5645,7 @@
      },
      "social.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -5675,7 +5675,7 @@
      },
      "ads.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -5687,7 +5687,7 @@
      },
      "ads.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 2,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -5705,13 +5705,13 @@
      },
      "customer.logins_5d": {
       "now": 12,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 6,
-      "usual": 4,
+      "usual": 3,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -5765,7 +5765,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -5777,7 +5777,7 @@
      },
      "web.dismissed": {
       "now": 20,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -5789,7 +5789,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -5819,7 +5819,7 @@
      },
      "social.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -5831,7 +5831,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -5861,7 +5861,7 @@
      },
      "ads.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -5879,7 +5879,7 @@
      },
      "customer.logins_5d": {
       "now": 18,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -5956,7 +5956,7 @@
      },
      "web.confirmed": {
       "now": 90,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -5968,7 +5968,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -5998,7 +5998,7 @@
      },
      "social.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -6040,7 +6040,7 @@
      },
      "ads.confirmed": {
       "now": 91,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -6052,7 +6052,7 @@
      },
      "ads.dismissed": {
       "now": 21,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -6070,7 +6070,7 @@
      },
      "customer.logins_5d": {
       "now": 17,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -6172,7 +6172,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -6184,7 +6184,7 @@
      },
      "web.dismissed": {
       "now": 11,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -6196,7 +6196,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -6214,7 +6214,7 @@
      },
      "social.confirmed": {
       "now": 96,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -6226,7 +6226,7 @@
      },
      "social.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -6256,7 +6256,7 @@
      },
      "ads.confirmed": {
       "now": 85,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -6268,7 +6268,7 @@
      },
      "ads.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -6286,7 +6286,7 @@
      },
      "customer.logins_5d": {
       "now": 14,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -6357,7 +6357,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -6375,7 +6375,7 @@
      },
      "web.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -6387,7 +6387,7 @@
      },
      "web.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -6417,7 +6417,7 @@
      },
      "social.confirmed": {
       "now": 82,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -6429,7 +6429,7 @@
      },
      "social.dismissed": {
       "now": 15,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -6441,7 +6441,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -6471,7 +6471,7 @@
      },
      "ads.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -6489,7 +6489,7 @@
      },
      "customer.logins_5d": {
       "now": 15,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -6567,7 +6567,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -6585,7 +6585,7 @@
      },
      "web.confirmed": {
       "now": 85,
-      "usual": 95,
+      "usual": 87,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -6597,7 +6597,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -6609,7 +6609,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -6639,7 +6639,7 @@
      },
      "social.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -6651,7 +6651,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -6669,7 +6669,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -6681,7 +6681,7 @@
      },
      "ads.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -6699,13 +6699,13 @@
      },
      "customer.logins_5d": {
       "now": 15,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 1,
-      "usual": 4,
+      "usual": 3,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -6770,7 +6770,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 85,
       "unusual": false,
       "unit": "%"
      },
@@ -6788,7 +6788,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -6800,7 +6800,7 @@
      },
      "web.dismissed": {
       "now": 30,
-      "usual": 5,
+      "usual": 12,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -6830,7 +6830,7 @@
      },
      "social.confirmed": {
       "now": 83,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -6854,7 +6854,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -6884,7 +6884,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -6973,7 +6973,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -6991,7 +6991,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -7033,7 +7033,7 @@
      },
      "social.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -7045,7 +7045,7 @@
      },
      "social.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -7075,7 +7075,7 @@
      },
      "ads.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -7087,7 +7087,7 @@
      },
      "ads.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -7105,7 +7105,7 @@
      },
      "customer.logins_5d": {
       "now": 10,
-      "usual": 15,
+      "usual": 18,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -7176,7 +7176,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -7194,7 +7194,7 @@
      },
      "web.confirmed": {
       "now": 83,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -7206,7 +7206,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -7278,7 +7278,7 @@
      },
      "ads.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -7290,7 +7290,7 @@
      },
      "ads.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -7308,13 +7308,13 @@
      },
      "customer.logins_5d": {
       "now": 18,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 1,
-      "usual": 4,
+      "usual": 3,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -7397,7 +7397,7 @@
      },
      "web.confirmed": {
       "now": 80,
-      "usual": 95,
+      "usual": 89,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -7409,7 +7409,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 10,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -7421,7 +7421,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -7451,7 +7451,7 @@
      },
      "social.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -7463,7 +7463,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -7481,7 +7481,7 @@
      },
      "ads.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -7493,7 +7493,7 @@
      },
      "ads.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -7511,7 +7511,7 @@
      },
      "customer.logins_5d": {
       "now": 12,
-      "usual": 15,
+      "usual": 18,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -7600,7 +7600,7 @@
      },
      "web.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -7642,7 +7642,7 @@
      },
      "social.confirmed": {
       "now": 90,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -7666,7 +7666,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -7684,7 +7684,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -7696,7 +7696,7 @@
      },
      "ads.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -7714,7 +7714,7 @@
      },
      "customer.logins_5d": {
       "now": 20,
-      "usual": 15,
+      "usual": 17,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -7789,7 +7789,7 @@
      },
      "web.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -7813,7 +7813,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -7843,7 +7843,7 @@
      },
      "social.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -7855,7 +7855,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -7885,7 +7885,7 @@
      },
      "ads.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -7903,7 +7903,7 @@
      },
      "customer.logins_5d": {
       "now": 14,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -7945,7 +7945,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -7975,7 +7975,7 @@
      },
      "web.dismissed": {
       "now": 12,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -8005,7 +8005,7 @@
      },
      "social.confirmed": {
       "now": 96,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -8017,7 +8017,7 @@
      },
      "social.dismissed": {
       "now": 1,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -8029,7 +8029,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -8047,7 +8047,7 @@
      },
      "ads.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -8077,7 +8077,7 @@
      },
      "customer.logins_5d": {
       "now": 18,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -8119,7 +8119,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -8137,7 +8137,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 86,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -8149,7 +8149,7 @@
      },
      "web.dismissed": {
       "now": 25,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -8161,7 +8161,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -8191,7 +8191,7 @@
      },
      "social.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -8203,7 +8203,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -8221,7 +8221,7 @@
      },
      "ads.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -8233,7 +8233,7 @@
      },
      "ads.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -8251,7 +8251,7 @@
      },
      "customer.logins_5d": {
       "now": 11,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -8328,7 +8328,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 84,
       "unusual": false,
       "unit": "%"
      },
@@ -8346,7 +8346,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -8358,7 +8358,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 11,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -8388,7 +8388,7 @@
      },
      "social.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -8442,7 +8442,7 @@
      },
      "ads.dismissed": {
       "now": 10,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -8502,7 +8502,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -8520,7 +8520,7 @@
      },
      "web.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -8532,7 +8532,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -8574,7 +8574,7 @@
      },
      "social.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -8586,7 +8586,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -8604,7 +8604,7 @@
      },
      "ads.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -8616,7 +8616,7 @@
      },
      "ads.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -8694,7 +8694,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 91,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -8706,7 +8706,7 @@
      },
      "web.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -8718,7 +8718,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -8736,7 +8736,7 @@
      },
      "social.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -8778,7 +8778,7 @@
      },
      "ads.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -8790,7 +8790,7 @@
      },
      "ads.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -8808,7 +8808,7 @@
      },
      "customer.logins_5d": {
       "now": 18,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -8883,7 +8883,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 85,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -8895,7 +8895,7 @@
      },
      "web.dismissed": {
       "now": 14,
-      "usual": 5,
+      "usual": 13,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -8907,7 +8907,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -8937,7 +8937,7 @@
      },
      "social.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -8967,7 +8967,7 @@
      },
      "ads.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -8979,7 +8979,7 @@
      },
      "ads.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -8997,7 +8997,7 @@
      },
      "customer.logins_5d": {
       "now": 20,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -9069,7 +9069,7 @@
      },
      "web.dismissed": {
       "now": 25,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -9099,7 +9099,7 @@
      },
      "social.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -9111,7 +9111,7 @@
      },
      "social.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -9141,7 +9141,7 @@
      },
      "ads.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -9153,7 +9153,7 @@
      },
      "ads.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -9171,7 +9171,7 @@
      },
      "customer.logins_5d": {
       "now": 20,
-      "usual": 15,
+      "usual": 18,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -9231,7 +9231,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -9249,7 +9249,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -9261,7 +9261,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -9303,7 +9303,7 @@
      },
      "social.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -9333,7 +9333,7 @@
      },
      "ads.confirmed": {
       "now": 82,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -9345,7 +9345,7 @@
      },
      "ads.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -9363,7 +9363,7 @@
      },
      "customer.logins_5d": {
       "now": 17,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -9422,7 +9422,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -9452,7 +9452,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -9494,7 +9494,7 @@
      },
      "social.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -9524,7 +9524,7 @@
      },
      "ads.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 91,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -9554,7 +9554,7 @@
      },
      "customer.logins_5d": {
       "now": 17,
-      "usual": 15,
+      "usual": 17,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -9614,7 +9614,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 86,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -9626,7 +9626,7 @@
      },
      "web.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 1,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -9638,7 +9638,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -9668,7 +9668,7 @@
      },
      "social.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -9680,7 +9680,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -9698,7 +9698,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -9710,7 +9710,7 @@
      },
      "ads.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -9804,7 +9804,7 @@
      },
      "web.confirmed": {
       "now": 90,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -9816,7 +9816,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -9846,7 +9846,7 @@
      },
      "social.confirmed": {
       "now": 99,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -9858,7 +9858,7 @@
      },
      "social.dismissed": {
       "now": 1,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -9870,7 +9870,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -9900,7 +9900,7 @@
      },
      "ads.dismissed": {
       "now": 11,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -9918,7 +9918,7 @@
      },
      "customer.logins_5d": {
       "now": 17,
-      "usual": 15,
+      "usual": 12,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -9978,7 +9978,7 @@
      },
      "web.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -9990,7 +9990,7 @@
      },
      "web.dismissed": {
       "now": 66,
-      "usual": 5,
+      "usual": 2,
       "unusual": true,
       "unit": "% of alerts"
      },
@@ -10020,7 +10020,7 @@
      },
      "social.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -10074,7 +10074,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -10092,7 +10092,7 @@
      },
      "customer.logins_5d": {
       "now": 17,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -10167,7 +10167,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -10179,7 +10179,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -10191,7 +10191,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -10209,7 +10209,7 @@
      },
      "social.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -10221,7 +10221,7 @@
      },
      "social.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -10233,7 +10233,7 @@
      },
      "ads.runs_ok": {
       "now": 97,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -10251,7 +10251,7 @@
      },
      "ads.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -10263,7 +10263,7 @@
      },
      "ads.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -10281,7 +10281,7 @@
      },
      "customer.logins_5d": {
       "now": 15,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -10341,7 +10341,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 84,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -10353,7 +10353,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 16,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -10365,7 +10365,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -10395,7 +10395,7 @@
      },
      "social.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -10437,7 +10437,7 @@
      },
      "ads.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -10455,7 +10455,7 @@
      },
      "customer.logins_5d": {
       "now": 6,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -10527,7 +10527,7 @@
      },
      "web.confirmed": {
       "now": 90,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -10539,7 +10539,7 @@
      },
      "web.dismissed": {
       "now": 9,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -10551,7 +10551,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -10569,7 +10569,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -10611,7 +10611,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -10623,7 +10623,7 @@
      },
      "ads.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 9,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -10641,7 +10641,7 @@
      },
      "customer.logins_5d": {
       "now": 15,
-      "usual": 15,
+      "usual": 19,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -10699,7 +10699,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -10717,7 +10717,7 @@
      },
      "web.confirmed": {
       "now": 96,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -10729,7 +10729,7 @@
      },
      "web.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -10741,7 +10741,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -10801,7 +10801,7 @@
      },
      "ads.confirmed": {
       "now": 90,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -10813,7 +10813,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -10879,7 +10879,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -10897,7 +10897,7 @@
      },
      "web.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -10909,7 +10909,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -10939,7 +10939,7 @@
      },
      "social.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -10981,7 +10981,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 91,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -10993,7 +10993,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -11011,13 +11011,13 @@
      },
      "customer.logins_5d": {
       "now": 13,
-      "usual": 15,
+      "usual": 17,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 5,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -11071,7 +11071,7 @@
      },
      "web.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -11083,7 +11083,7 @@
      },
      "web.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -11113,7 +11113,7 @@
      },
      "social.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -11125,7 +11125,7 @@
      },
      "social.dismissed": {
       "now": 1,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -11155,7 +11155,7 @@
      },
      "ads.confirmed": {
       "now": 91,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -11167,7 +11167,7 @@
      },
      "ads.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -11185,13 +11185,13 @@
      },
      "customer.logins_5d": {
       "now": 15,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 4,
-      "usual": 4,
+      "usual": 3,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -11245,7 +11245,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -11257,7 +11257,7 @@
      },
      "web.dismissed": {
       "now": 20,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -11269,7 +11269,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -11287,7 +11287,7 @@
      },
      "social.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -11299,7 +11299,7 @@
      },
      "social.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -11311,7 +11311,7 @@
      },
      "ads.runs_ok": {
       "now": 97,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -11341,7 +11341,7 @@
      },
      "ads.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -11359,7 +11359,7 @@
      },
      "customer.logins_5d": {
       "now": 22,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -11419,7 +11419,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -11431,7 +11431,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 29,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -11443,7 +11443,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -11461,7 +11461,7 @@
      },
      "social.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -11485,7 +11485,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -11575,7 +11575,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -11593,7 +11593,7 @@
      },
      "web.confirmed": {
       "now": 88,
-      "usual": 95,
+      "usual": 91,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -11605,7 +11605,7 @@
      },
      "web.dismissed": {
       "now": 11,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -11617,7 +11617,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -11635,7 +11635,7 @@
      },
      "social.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -11647,7 +11647,7 @@
      },
      "social.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -11659,7 +11659,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -11689,7 +11689,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -11707,13 +11707,13 @@
      },
      "customer.logins_5d": {
       "now": 10,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 6,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -11781,7 +11781,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -11793,7 +11793,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 12,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -11805,7 +11805,7 @@
      },
      "social.runs_ok": {
       "now": 97,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -11823,7 +11823,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -11877,7 +11877,7 @@
      },
      "ads.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -11895,7 +11895,7 @@
      },
      "customer.logins_5d": {
       "now": 0,
-      "usual": 15,
+      "usual": 14,
       "unusual": true,
       "unit": "logins in 5 working days"
      },
@@ -11969,7 +11969,7 @@
      },
      "web.confirmed": {
       "now": 90,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -11981,7 +11981,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -11993,7 +11993,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -12011,7 +12011,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -12065,7 +12065,7 @@
      },
      "ads.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -12083,7 +12083,7 @@
      },
      "customer.logins_5d": {
       "now": 11,
-      "usual": 15,
+      "usual": 18,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -12125,7 +12125,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -12143,7 +12143,7 @@
      },
      "web.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -12155,7 +12155,7 @@
      },
      "web.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -12167,7 +12167,7 @@
      },
      "social.runs_ok": {
       "now": 97,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -12197,7 +12197,7 @@
      },
      "social.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -12227,7 +12227,7 @@
      },
      "ads.confirmed": {
       "now": null,
-      "usual": 95,
+      "usual": 90,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -12257,7 +12257,7 @@
      },
      "customer.logins_5d": {
       "now": 13,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -12336,7 +12336,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -12366,7 +12366,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -12378,7 +12378,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -12438,7 +12438,7 @@
      },
      "ads.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -12450,7 +12450,7 @@
      },
      "ads.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -12474,7 +12474,7 @@
      },
      "customer.waiting": {
       "now": 4,
-      "usual": 4,
+      "usual": 6,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -12540,7 +12540,7 @@
      },
      "web.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -12582,7 +12582,7 @@
      },
      "social.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -12612,7 +12612,7 @@
      },
      "ads.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -12624,7 +12624,7 @@
      },
      "ads.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -12702,7 +12702,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 99,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -12726,7 +12726,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -12756,7 +12756,7 @@
      },
      "social.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -12786,7 +12786,7 @@
      },
      "ads.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -12816,7 +12816,7 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 17,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -12876,7 +12876,7 @@
      },
      "web.confirmed": {
       "now": 86,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -12888,7 +12888,7 @@
      },
      "web.dismissed": {
       "now": 12,
-      "usual": 5,
+      "usual": 29,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -12900,7 +12900,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -12918,7 +12918,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -12930,7 +12930,7 @@
      },
      "social.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -12996,7 +12996,7 @@
      },
      "customer.waiting": {
       "now": 6,
-      "usual": 4,
+      "usual": 2,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -13049,7 +13049,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -13067,7 +13067,7 @@
      },
      "web.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -13079,7 +13079,7 @@
      },
      "web.dismissed": {
       "now": 10,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -13091,7 +13091,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -13109,7 +13109,7 @@
      },
      "social.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -13151,7 +13151,7 @@
      },
      "ads.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -13163,7 +13163,7 @@
      },
      "ads.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -13250,7 +13250,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -13268,7 +13268,7 @@
      },
      "web.confirmed": {
       "now": 78,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -13280,7 +13280,7 @@
      },
      "web.dismissed": {
       "now": 10,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -13322,7 +13322,7 @@
      },
      "social.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -13364,7 +13364,7 @@
      },
      "ads.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -13382,13 +13382,13 @@
      },
      "customer.logins_5d": {
       "now": 14,
-      "usual": 15,
+      "usual": 9,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 6,
-      "usual": 4,
+      "usual": 6,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -13442,7 +13442,7 @@
      },
      "web.confirmed": {
       "now": 84,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -13454,7 +13454,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -13466,7 +13466,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -13526,7 +13526,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -13538,7 +13538,7 @@
      },
      "ads.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -13556,13 +13556,13 @@
      },
      "customer.logins_5d": {
       "now": 13,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 2,
-      "usual": 4,
+      "usual": 3,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -13616,7 +13616,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -13628,7 +13628,7 @@
      },
      "web.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -13658,7 +13658,7 @@
      },
      "social.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -13682,7 +13682,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 85,
       "unusual": false,
       "unit": "%"
      },
@@ -13700,7 +13700,7 @@
      },
      "ads.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 90,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -13790,7 +13790,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -13808,7 +13808,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -13820,7 +13820,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -13850,7 +13850,7 @@
      },
      "social.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -13862,7 +13862,7 @@
      },
      "social.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -13904,7 +13904,7 @@
      },
      "ads.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -13928,7 +13928,7 @@
      },
      "customer.waiting": {
       "now": 1,
-      "usual": 4,
+      "usual": 6,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -14019,7 +14019,7 @@
      },
      "web.confirmed": {
       "now": 88,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -14031,7 +14031,7 @@
      },
      "web.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -14073,7 +14073,7 @@
      },
      "social.dismissed": {
       "now": 10,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -14103,7 +14103,7 @@
      },
      "ads.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -14133,7 +14133,7 @@
      },
      "customer.logins_5d": {
       "now": 14,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -14193,7 +14193,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -14205,7 +14205,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -14217,7 +14217,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -14247,7 +14247,7 @@
      },
      "social.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -14277,7 +14277,7 @@
      },
      "ads.confirmed": {
       "now": 87,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -14289,7 +14289,7 @@
      },
      "ads.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -14307,7 +14307,7 @@
      },
      "customer.logins_5d": {
       "now": 17,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -14379,7 +14379,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 32,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -14391,7 +14391,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -14409,7 +14409,7 @@
      },
      "social.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -14421,7 +14421,7 @@
      },
      "social.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -14451,7 +14451,7 @@
      },
      "ads.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -14481,7 +14481,7 @@
      },
      "customer.logins_5d": {
       "now": 11,
-      "usual": 15,
+      "usual": 17,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -14523,7 +14523,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -14541,7 +14541,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -14553,7 +14553,7 @@
      },
      "web.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -14565,7 +14565,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -14637,7 +14637,7 @@
      },
      "ads.dismissed": {
       "now": 15,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -14655,13 +14655,13 @@
      },
      "customer.logins_5d": {
       "now": 10,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 2,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -14748,7 +14748,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -14760,7 +14760,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -14790,7 +14790,7 @@
      },
      "social.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -14802,7 +14802,7 @@
      },
      "social.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -14844,7 +14844,7 @@
      },
      "ads.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -14862,13 +14862,13 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 9,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 3,
-      "usual": 4,
+      "usual": 6,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -14922,7 +14922,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -14934,7 +14934,7 @@
      },
      "web.dismissed": {
       "now": 14,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -14946,7 +14946,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -14964,7 +14964,7 @@
      },
      "social.confirmed": {
       "now": 33,
-      "usual": 95,
+      "usual": 97,
       "unusual": true,
       "unit": "% of takedowns filed"
      },
@@ -15006,7 +15006,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -15018,7 +15018,7 @@
      },
      "ads.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -15042,7 +15042,7 @@
      },
      "customer.waiting": {
       "now": 5,
-      "usual": 4,
+      "usual": 3,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -15110,7 +15110,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -15122,7 +15122,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -15134,7 +15134,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -15152,7 +15152,7 @@
      },
      "social.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -15164,7 +15164,7 @@
      },
      "social.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -15176,7 +15176,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 84,
       "unusual": false,
       "unit": "%"
      },
@@ -15194,7 +15194,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 90,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -15224,7 +15224,7 @@
      },
      "customer.logins_5d": {
       "now": 14,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -15307,7 +15307,7 @@
      },
      "web.confirmed": {
       "now": 79,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -15319,7 +15319,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -15331,7 +15331,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -15349,7 +15349,7 @@
      },
      "social.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -15361,7 +15361,7 @@
      },
      "social.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -15373,7 +15373,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -15403,7 +15403,7 @@
      },
      "ads.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -15421,7 +15421,7 @@
      },
      "customer.logins_5d": {
       "now": 14,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -15497,7 +15497,7 @@
      },
      "web.confirmed": {
       "now": 83,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -15509,7 +15509,7 @@
      },
      "web.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -15551,7 +15551,7 @@
      },
      "social.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -15611,7 +15611,7 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 17,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -15671,7 +15671,7 @@
      },
      "web.confirmed": {
       "now": 88,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -15695,7 +15695,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -15725,7 +15725,7 @@
      },
      "social.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -15755,7 +15755,7 @@
      },
      "ads.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -15767,7 +15767,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -15785,13 +15785,13 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 19,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 2,
-      "usual": 4,
+      "usual": 3,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -15845,7 +15845,7 @@
      },
      "web.confirmed": {
       "now": 91,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -15857,7 +15857,7 @@
      },
      "web.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 39,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -15869,7 +15869,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -15899,7 +15899,7 @@
      },
      "social.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -15929,7 +15929,7 @@
      },
      "ads.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -15941,7 +15941,7 @@
      },
      "ads.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -15959,7 +15959,7 @@
      },
      "customer.logins_5d": {
       "now": 15,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -16030,7 +16030,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -16048,7 +16048,7 @@
      },
      "web.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -16060,7 +16060,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -16072,7 +16072,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -16090,7 +16090,7 @@
      },
      "social.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -16162,13 +16162,13 @@
      },
      "customer.logins_5d": {
       "now": 19,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 6,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -16222,7 +16222,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -16234,7 +16234,7 @@
      },
      "web.dismissed": {
       "now": 20,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -16306,7 +16306,7 @@
      },
      "ads.confirmed": {
       "now": 88,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -16318,7 +16318,7 @@
      },
      "ads.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -16336,13 +16336,13 @@
      },
      "customer.logins_5d": {
       "now": 8,
-      "usual": 15,
+      "usual": 8,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 7,
-      "usual": 4,
+      "usual": 6,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -16396,7 +16396,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -16408,7 +16408,7 @@
      },
      "web.dismissed": {
       "now": 13,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -16438,7 +16438,7 @@
      },
      "social.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 87,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -16480,7 +16480,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -16510,13 +16510,13 @@
      },
      "customer.logins_5d": {
       "now": 11,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 6,
-      "usual": 4,
+      "usual": 3,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -16570,7 +16570,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -16582,7 +16582,7 @@
      },
      "web.dismissed": {
       "now": 14,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -16612,7 +16612,7 @@
      },
      "social.confirmed": {
       "now": 96,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -16624,7 +16624,7 @@
      },
      "social.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -16636,7 +16636,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 84,
       "unusual": false,
       "unit": "%"
      },
@@ -16654,7 +16654,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -16666,7 +16666,7 @@
      },
      "ads.dismissed": {
       "now": 11,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -16743,7 +16743,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -16773,7 +16773,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -16803,7 +16803,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -16845,7 +16845,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -16875,7 +16875,7 @@
      },
      "customer.logins_5d": {
       "now": 14,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -16952,7 +16952,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -17006,7 +17006,7 @@
      },
      "social.dismissed": {
       "now": 9,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -17066,7 +17066,7 @@
      },
      "customer.logins_5d": {
       "now": 11,
-      "usual": 15,
+      "usual": 17,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -17160,7 +17160,7 @@
      },
      "web.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -17172,7 +17172,7 @@
      },
      "web.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -17202,7 +17202,7 @@
      },
      "social.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -17244,7 +17244,7 @@
      },
      "ads.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 91,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -17274,13 +17274,13 @@
      },
      "customer.logins_5d": {
       "now": 14,
-      "usual": 15,
+      "usual": 17,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 7,
-      "usual": 4,
+      "usual": 3,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -17355,7 +17355,7 @@
      },
      "web.confirmed": {
       "now": 86,
-      "usual": 95,
+      "usual": 91,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -17367,7 +17367,7 @@
      },
      "web.dismissed": {
       "now": 22,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -17379,7 +17379,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -17397,7 +17397,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -17451,7 +17451,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -17469,7 +17469,7 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -17529,7 +17529,7 @@
      },
      "web.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -17541,7 +17541,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -17553,7 +17553,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -17583,7 +17583,7 @@
      },
      "social.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -17613,7 +17613,7 @@
      },
      "ads.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -17625,7 +17625,7 @@
      },
      "ads.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -17649,7 +17649,7 @@
      },
      "customer.waiting": {
       "now": 1,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -17720,7 +17720,7 @@
      },
      "web.confirmed": {
       "now": 50,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -17732,7 +17732,7 @@
      },
      "web.dismissed": {
       "now": 33,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -17762,7 +17762,7 @@
      },
      "social.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -17774,7 +17774,7 @@
      },
      "social.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -17786,7 +17786,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -17804,7 +17804,7 @@
      },
      "ads.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -17816,7 +17816,7 @@
      },
      "ads.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -17834,13 +17834,13 @@
      },
      "customer.logins_5d": {
       "now": 15,
-      "usual": 15,
+      "usual": 11,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 2,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -17894,7 +17894,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -17906,7 +17906,7 @@
      },
      "web.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -17936,7 +17936,7 @@
      },
      "social.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 89,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -17978,7 +17978,7 @@
      },
      "ads.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 99,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -18008,7 +18008,7 @@
      },
      "customer.logins_5d": {
       "now": 12,
-      "usual": 15,
+      "usual": 12,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -18068,7 +18068,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -18080,7 +18080,7 @@
      },
      "web.dismissed": {
       "now": 61,
-      "usual": 5,
+      "usual": 7,
       "unusual": true,
       "unit": "% of alerts"
      },
@@ -18110,7 +18110,7 @@
      },
      "social.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -18122,7 +18122,7 @@
      },
      "social.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -18134,7 +18134,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 84,
       "unusual": false,
       "unit": "%"
      },
@@ -18152,7 +18152,7 @@
      },
      "ads.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -18164,7 +18164,7 @@
      },
      "ads.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -18182,7 +18182,7 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -18240,7 +18240,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -18258,7 +18258,7 @@
      },
      "web.confirmed": {
       "now": 96,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -18270,7 +18270,7 @@
      },
      "web.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -18312,7 +18312,7 @@
      },
      "social.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -18342,7 +18342,7 @@
      },
      "ads.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -18354,7 +18354,7 @@
      },
      "ads.dismissed": {
       "now": 11,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -18372,13 +18372,13 @@
      },
      "customer.logins_5d": {
       "now": 12,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 6,
-      "usual": 4,
+      "usual": 3,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -18414,7 +18414,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -18432,7 +18432,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -18486,7 +18486,7 @@
      },
      "social.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -18528,7 +18528,7 @@
      },
      "ads.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -18546,7 +18546,7 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -18622,7 +18622,7 @@
      },
      "web.confirmed": {
       "now": null,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -18634,7 +18634,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -18664,7 +18664,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -18706,7 +18706,7 @@
      },
      "ads.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -18718,7 +18718,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -18736,7 +18736,7 @@
      },
      "customer.logins_5d": {
       "now": 19,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -18830,7 +18830,7 @@
      },
      "web.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 89,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -18842,7 +18842,7 @@
      },
      "web.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -18854,7 +18854,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -18914,7 +18914,7 @@
      },
      "ads.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -18926,7 +18926,7 @@
      },
      "ads.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -18944,7 +18944,7 @@
      },
      "customer.logins_5d": {
       "now": 15,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -19026,7 +19026,7 @@
      },
      "web.confirmed": {
       "now": 91,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -19080,7 +19080,7 @@
      },
      "social.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -19110,7 +19110,7 @@
      },
      "ads.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -19122,7 +19122,7 @@
      },
      "ads.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -19140,13 +19140,13 @@
      },
      "customer.logins_5d": {
       "now": 17,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 4,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -19200,7 +19200,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 91,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -19212,7 +19212,7 @@
      },
      "web.dismissed": {
       "now": 11,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -19242,7 +19242,7 @@
      },
      "social.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -19266,7 +19266,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -19284,7 +19284,7 @@
      },
      "ads.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -19296,7 +19296,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -19314,13 +19314,13 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 4,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -19374,7 +19374,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -19386,7 +19386,7 @@
      },
      "web.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -19416,7 +19416,7 @@
      },
      "social.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 88,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -19458,7 +19458,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -19488,7 +19488,7 @@
      },
      "customer.logins_5d": {
       "now": 17,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -19577,7 +19577,7 @@
      },
      "web.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -19589,7 +19589,7 @@
      },
      "web.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 28,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -19601,7 +19601,7 @@
      },
      "social.runs_ok": {
       "now": 97,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -19619,7 +19619,7 @@
      },
      "social.confirmed": {
       "now": 96,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -19631,7 +19631,7 @@
      },
      "social.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -19661,7 +19661,7 @@
      },
      "ads.confirmed": {
       "now": 83,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -19691,7 +19691,7 @@
      },
      "customer.logins_5d": {
       "now": 18,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -19766,7 +19766,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -19784,7 +19784,7 @@
      },
      "web.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -19796,7 +19796,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 2,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -19808,7 +19808,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -19826,7 +19826,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -19838,7 +19838,7 @@
      },
      "social.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -19850,7 +19850,7 @@
      },
      "ads.runs_ok": {
       "now": 97,
-      "usual": 99,
+      "usual": 98,
       "unusual": false,
       "unit": "%"
      },
@@ -19868,7 +19868,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -19880,7 +19880,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -19898,13 +19898,13 @@
      },
      "customer.logins_5d": {
       "now": 13,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 5,
-      "usual": 4,
+      "usual": 3,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -19976,7 +19976,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -20048,7 +20048,7 @@
      },
      "social.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -20078,7 +20078,7 @@
      },
      "ads.confirmed": {
       "now": 80,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -20090,7 +20090,7 @@
      },
      "ads.dismissed": {
       "now": 9,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -20108,7 +20108,7 @@
      },
      "customer.logins_5d": {
       "now": 18,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -20186,7 +20186,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 84,
       "unusual": false,
       "unit": "%"
      },
@@ -20216,7 +20216,7 @@
      },
      "web.dismissed": {
       "now": 25,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -20246,7 +20246,7 @@
      },
      "social.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -20288,7 +20288,7 @@
      },
      "ads.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -20300,7 +20300,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -20318,7 +20318,7 @@
      },
      "customer.logins_5d": {
       "now": 21,
-      "usual": 15,
+      "usual": 17,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -20411,7 +20411,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -20423,7 +20423,7 @@
      },
      "web.dismissed": {
       "now": 20,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -20435,7 +20435,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -20495,7 +20495,7 @@
      },
      "ads.confirmed": {
       "now": 73,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -20507,7 +20507,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -20634,7 +20634,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 2,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -20664,7 +20664,7 @@
      },
      "social.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -20676,7 +20676,7 @@
      },
      "social.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -20706,7 +20706,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -20718,7 +20718,7 @@
      },
      "ads.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -20837,7 +20837,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -20891,7 +20891,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -20909,7 +20909,7 @@
      },
      "ads.confirmed": {
       "now": 86,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -20939,7 +20939,7 @@
      },
      "customer.logins_5d": {
       "now": 11,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -21028,7 +21028,7 @@
      },
      "web.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -21040,7 +21040,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -21070,7 +21070,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 88,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -21112,7 +21112,7 @@
      },
      "ads.confirmed": {
       "now": 88,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -21124,7 +21124,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -21142,7 +21142,7 @@
      },
      "customer.logins_5d": {
       "now": 15,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -21184,7 +21184,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -21202,7 +21202,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -21214,7 +21214,7 @@
      },
      "web.dismissed": {
       "now": 11,
-      "usual": 5,
+      "usual": 24,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -21244,7 +21244,7 @@
      },
      "social.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -21286,7 +21286,7 @@
      },
      "ads.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -21298,7 +21298,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -21316,7 +21316,7 @@
      },
      "customer.logins_5d": {
       "now": 21,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -21358,7 +21358,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -21376,7 +21376,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -21388,7 +21388,7 @@
      },
      "web.dismissed": {
       "now": 14,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -21400,7 +21400,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -21430,7 +21430,7 @@
      },
      "social.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -21442,7 +21442,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 98,
       "unusual": false,
       "unit": "%"
      },
@@ -21460,7 +21460,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 99,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -21472,7 +21472,7 @@
      },
      "ads.dismissed": {
       "now": 10,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -21490,13 +21490,13 @@
      },
      "customer.logins_5d": {
       "now": 10,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 6,
-      "usual": 4,
+      "usual": 3,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -21550,7 +21550,7 @@
      },
      "web.confirmed": {
       "now": 90,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -21562,7 +21562,7 @@
      },
      "web.dismissed": {
       "now": 9,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -21646,7 +21646,7 @@
      },
      "ads.dismissed": {
       "now": 12,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -21664,13 +21664,13 @@
      },
      "customer.logins_5d": {
       "now": 14,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 7,
-      "usual": 4,
+      "usual": 3,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -21722,7 +21722,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 84,
       "unusual": false,
       "unit": "%"
      },
@@ -21740,7 +21740,7 @@
      },
      "web.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -21782,7 +21782,7 @@
      },
      "social.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -21836,7 +21836,7 @@
      },
      "ads.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -21854,7 +21854,7 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 18,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -21914,7 +21914,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -21926,7 +21926,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -21938,7 +21938,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -21968,7 +21968,7 @@
      },
      "social.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -21998,7 +21998,7 @@
      },
      "ads.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -22010,7 +22010,7 @@
      },
      "ads.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -22028,7 +22028,7 @@
      },
      "customer.logins_5d": {
       "now": 0,
-      "usual": 15,
+      "usual": 12,
       "unusual": true,
       "unit": "logins in 5 working days"
      },
@@ -22114,7 +22114,7 @@
      },
      "web.dismissed": {
       "now": 14,
-      "usual": 5,
+      "usual": 1,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -22144,7 +22144,7 @@
      },
      "social.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -22156,7 +22156,7 @@
      },
      "social.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -22186,7 +22186,7 @@
      },
      "ads.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -22198,7 +22198,7 @@
      },
      "ads.dismissed": {
       "now": 11,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -22216,7 +22216,7 @@
      },
      "customer.logins_5d": {
       "now": 19,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -22293,7 +22293,7 @@
      },
      "web.confirmed": {
       "now": 88,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -22305,7 +22305,7 @@
      },
      "web.dismissed": {
       "now": 20,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -22335,7 +22335,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -22347,7 +22347,7 @@
      },
      "social.dismissed": {
       "now": 1,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -22377,7 +22377,7 @@
      },
      "ads.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 91,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -22407,7 +22407,7 @@
      },
      "customer.logins_5d": {
       "now": 22,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -22467,7 +22467,7 @@
      },
      "web.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -22479,7 +22479,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -22509,7 +22509,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -22521,7 +22521,7 @@
      },
      "social.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -22551,7 +22551,7 @@
      },
      "ads.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -22563,7 +22563,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 2,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -22581,7 +22581,7 @@
      },
      "customer.logins_5d": {
       "now": 19,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -22657,7 +22657,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -22675,7 +22675,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -22687,7 +22687,7 @@
      },
      "web.dismissed": {
       "now": 20,
-      "usual": 5,
+      "usual": 24,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -22729,7 +22729,7 @@
      },
      "social.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -22759,7 +22759,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -22771,7 +22771,7 @@
      },
      "ads.dismissed": {
       "now": 11,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -22789,7 +22789,7 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 18,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -22831,7 +22831,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -22849,7 +22849,7 @@
      },
      "web.confirmed": {
       "now": 89,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -22861,7 +22861,7 @@
      },
      "web.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -22873,7 +22873,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -22903,7 +22903,7 @@
      },
      "social.dismissed": {
       "now": 9,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -22915,7 +22915,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 98,
       "unusual": false,
       "unit": "%"
      },
@@ -22933,7 +22933,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 99,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -22945,7 +22945,7 @@
      },
      "ads.dismissed": {
       "now": 13,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -22963,7 +22963,7 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 11,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -23023,7 +23023,7 @@
      },
      "web.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -23035,7 +23035,7 @@
      },
      "web.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -23119,7 +23119,7 @@
      },
      "ads.dismissed": {
       "now": 10,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -23194,7 +23194,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 84,
       "unusual": false,
       "unit": "%"
      },
@@ -23212,7 +23212,7 @@
      },
      "web.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -23224,7 +23224,7 @@
      },
      "web.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -23296,7 +23296,7 @@
      },
      "ads.confirmed": {
       "now": 90,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -23308,7 +23308,7 @@
      },
      "ads.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -23326,13 +23326,13 @@
      },
      "customer.logins_5d": {
       "now": 20,
-      "usual": 15,
+      "usual": 18,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 3,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -23384,7 +23384,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -23402,7 +23402,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -23414,7 +23414,7 @@
      },
      "web.dismissed": {
       "now": 12,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -23426,7 +23426,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -23444,7 +23444,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -23486,7 +23486,7 @@
      },
      "ads.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -23498,7 +23498,7 @@
      },
      "ads.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -23516,13 +23516,13 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 8,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 6,
-      "usual": 4,
+      "usual": 6,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -23592,7 +23592,7 @@
      },
      "web.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -23604,7 +23604,7 @@
      },
      "web.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 1,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -23634,7 +23634,7 @@
      },
      "social.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -23676,7 +23676,7 @@
      },
      "ads.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -23706,7 +23706,7 @@
      },
      "customer.logins_5d": {
       "now": 14,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -23781,7 +23781,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 90,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -23793,7 +23793,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 13,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -23865,7 +23865,7 @@
      },
      "ads.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -23877,7 +23877,7 @@
      },
      "ads.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -23895,7 +23895,7 @@
      },
      "customer.logins_5d": {
       "now": 11,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -23937,7 +23937,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -23967,7 +23967,7 @@
      },
      "web.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 2,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -23997,7 +23997,7 @@
      },
      "social.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -24009,7 +24009,7 @@
      },
      "social.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -24039,7 +24039,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 91,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -24051,7 +24051,7 @@
      },
      "ads.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 2,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -24069,7 +24069,7 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 17,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -24111,7 +24111,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -24129,7 +24129,7 @@
      },
      "web.confirmed": {
       "now": 86,
-      "usual": 95,
+      "usual": 98,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -24141,7 +24141,7 @@
      },
      "web.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 25,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -24183,7 +24183,7 @@
      },
      "social.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -24213,7 +24213,7 @@
      },
      "ads.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -24243,7 +24243,7 @@
      },
      "customer.logins_5d": {
       "now": 10,
-      "usual": 15,
+      "usual": 18,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -24285,7 +24285,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -24315,7 +24315,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -24327,7 +24327,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -24357,7 +24357,7 @@
      },
      "social.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -24387,7 +24387,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 99,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -24399,7 +24399,7 @@
      },
      "ads.dismissed": {
       "now": 14,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -24417,13 +24417,13 @@
      },
      "customer.logins_5d": {
       "now": 14,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 2,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -24477,7 +24477,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -24489,7 +24489,7 @@
      },
      "web.dismissed": {
       "now": 12,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -24519,7 +24519,7 @@
      },
      "social.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -24531,7 +24531,7 @@
      },
      "social.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -24561,7 +24561,7 @@
      },
      "ads.confirmed": {
       "now": 91,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -24573,7 +24573,7 @@
      },
      "ads.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -24633,7 +24633,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 84,
       "unusual": false,
       "unit": "%"
      },
@@ -24651,7 +24651,7 @@
      },
      "web.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -24663,7 +24663,7 @@
      },
      "web.dismissed": {
       "now": 9,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -24705,7 +24705,7 @@
      },
      "social.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -24717,7 +24717,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -24735,7 +24735,7 @@
      },
      "ads.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 91,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -24747,7 +24747,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -24765,13 +24765,13 @@
      },
      "customer.logins_5d": {
       "now": 15,
-      "usual": 15,
+      "usual": 19,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 6,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -24845,7 +24845,7 @@
      },
      "web.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -24857,7 +24857,7 @@
      },
      "web.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -24887,7 +24887,7 @@
      },
      "social.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -24929,7 +24929,7 @@
      },
      "ads.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -24941,7 +24941,7 @@
      },
      "ads.dismissed": {
       "now": 14,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -24959,13 +24959,13 @@
      },
      "customer.logins_5d": {
       "now": 14,
-      "usual": 15,
+      "usual": 9,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 7,
-      "usual": 4,
+      "usual": 6,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -25034,7 +25034,7 @@
      },
      "web.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -25046,7 +25046,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 2,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -25076,7 +25076,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -25148,7 +25148,7 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -25208,7 +25208,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -25220,7 +25220,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 10,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -25262,7 +25262,7 @@
      },
      "social.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -25292,7 +25292,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -25304,7 +25304,7 @@
      },
      "ads.dismissed": {
       "now": 10,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -25398,7 +25398,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -25416,7 +25416,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -25428,7 +25428,7 @@
      },
      "web.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -25440,7 +25440,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -25458,7 +25458,7 @@
      },
      "social.confirmed": {
       "now": 89,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -25470,7 +25470,7 @@
      },
      "social.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -25500,7 +25500,7 @@
      },
      "ads.confirmed": {
       "now": 87,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -25512,7 +25512,7 @@
      },
      "ads.dismissed": {
       "now": 12,
-      "usual": 5,
+      "usual": 2,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -25530,7 +25530,7 @@
      },
      "customer.logins_5d": {
       "now": 15,
-      "usual": 15,
+      "usual": 17,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -25572,7 +25572,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -25590,7 +25590,7 @@
      },
      "web.confirmed": {
       "now": 91,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -25602,7 +25602,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -25674,7 +25674,7 @@
      },
      "ads.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -25686,7 +25686,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -25704,7 +25704,7 @@
      },
      "customer.logins_5d": {
       "now": 12,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -25762,7 +25762,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -25780,7 +25780,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -25792,7 +25792,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -25804,7 +25804,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -25822,7 +25822,7 @@
      },
      "social.confirmed": {
       "now": 96,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -25864,7 +25864,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 100,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -25876,7 +25876,7 @@
      },
      "ads.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -25894,13 +25894,13 @@
      },
      "customer.logins_5d": {
       "now": 13,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 5,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -25989,7 +25989,7 @@
      },
      "web.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -26001,7 +26001,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -26031,7 +26031,7 @@
      },
      "social.confirmed": {
       "now": 91,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -26073,7 +26073,7 @@
      },
      "ads.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -26085,7 +26085,7 @@
      },
      "ads.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -26163,7 +26163,7 @@
      },
      "web.confirmed": {
       "now": 75,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -26175,7 +26175,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -26217,7 +26217,7 @@
      },
      "social.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -26229,7 +26229,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -26247,7 +26247,7 @@
      },
      "ads.confirmed": {
       "now": 91,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -26259,7 +26259,7 @@
      },
      "ads.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -26277,13 +26277,13 @@
      },
      "customer.logins_5d": {
       "now": 14,
-      "usual": 15,
+      "usual": 18,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 3,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -26367,7 +26367,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -26439,7 +26439,7 @@
      },
      "ads.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -26469,13 +26469,13 @@
      },
      "customer.logins_5d": {
       "now": 6,
-      "usual": 15,
+      "usual": 8,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 5,
-      "usual": 4,
+      "usual": 7,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -26529,7 +26529,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -26541,7 +26541,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 2,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -26583,7 +26583,7 @@
      },
      "social.dismissed": {
       "now": 1,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -26613,7 +26613,7 @@
      },
      "ads.confirmed": {
       "now": 98,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -26643,13 +26643,13 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 1,
-      "usual": 4,
+      "usual": 3,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -26685,7 +26685,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -26703,7 +26703,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -26715,7 +26715,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 9,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -26745,7 +26745,7 @@
      },
      "social.confirmed": {
       "now": 96,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -26757,7 +26757,7 @@
      },
      "social.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -26787,7 +26787,7 @@
      },
      "ads.confirmed": {
       "now": 96,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -26817,13 +26817,13 @@
      },
      "customer.logins_5d": {
       "now": 10,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 4,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -26877,7 +26877,7 @@
      },
      "web.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -26889,7 +26889,7 @@
      },
      "web.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -26901,7 +26901,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -26919,7 +26919,7 @@
      },
      "social.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -26931,7 +26931,7 @@
      },
      "social.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -26961,7 +26961,7 @@
      },
      "ads.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -26973,7 +26973,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -26991,7 +26991,7 @@
      },
      "customer.logins_5d": {
       "now": 13,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -27063,7 +27063,7 @@
      },
      "web.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -27075,7 +27075,7 @@
      },
      "social.runs_ok": {
       "now": 97,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -27093,7 +27093,7 @@
      },
      "social.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -27105,7 +27105,7 @@
      },
      "social.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -27135,7 +27135,7 @@
      },
      "ads.confirmed": {
       "now": 88,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -27165,7 +27165,7 @@
      },
      "customer.logins_5d": {
       "now": 15,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -27221,7 +27221,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -27239,7 +27239,7 @@
      },
      "web.confirmed": {
       "now": 87,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -27251,7 +27251,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -27263,7 +27263,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -27281,7 +27281,7 @@
      },
      "social.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -27323,7 +27323,7 @@
      },
      "ads.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -27335,7 +27335,7 @@
      },
      "ads.dismissed": {
       "now": 9,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -27353,7 +27353,7 @@
      },
      "customer.logins_5d": {
       "now": 19,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -27395,7 +27395,7 @@
      },
      "web.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -27413,7 +27413,7 @@
      },
      "web.confirmed": {
       "now": 85,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -27425,7 +27425,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -27437,7 +27437,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -27455,7 +27455,7 @@
      },
      "social.confirmed": {
       "now": 99,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -27479,7 +27479,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -27497,7 +27497,7 @@
      },
      "ads.confirmed": {
       "now": 96,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -27509,7 +27509,7 @@
      },
      "ads.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -27527,13 +27527,13 @@
      },
      "customer.logins_5d": {
       "now": 12,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 4,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -27605,7 +27605,7 @@
      },
      "web.confirmed": {
       "now": 80,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -27617,7 +27617,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -27647,7 +27647,7 @@
      },
      "social.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -27671,7 +27671,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -27689,7 +27689,7 @@
      },
      "ads.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -27701,7 +27701,7 @@
      },
      "ads.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -27719,13 +27719,13 @@
      },
      "customer.logins_5d": {
       "now": 12,
-      "usual": 15,
+      "usual": 17,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 2,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -27785,7 +27785,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -27803,7 +27803,7 @@
      },
      "web.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -27815,7 +27815,7 @@
      },
      "web.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -27845,7 +27845,7 @@
      },
      "social.confirmed": {
       "now": 96,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -27857,7 +27857,7 @@
      },
      "social.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -27887,7 +27887,7 @@
      },
      "ads.confirmed": {
       "now": 90,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -27899,7 +27899,7 @@
      },
      "ads.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -27917,13 +27917,13 @@
      },
      "customer.logins_5d": {
       "now": 18,
-      "usual": 15,
+      "usual": 10,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 7,
-      "usual": 4,
+      "usual": 6,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -27959,7 +27959,7 @@
      },
      "web.runs_ok": {
       "now": 97,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -27977,7 +27977,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -27989,7 +27989,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 2,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -28001,7 +28001,7 @@
      },
      "social.runs_ok": {
       "now": 0,
-      "usual": 99,
+      "usual": 100,
       "unusual": true,
       "unit": "%"
      },
@@ -28031,7 +28031,7 @@
      },
      "social.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -28043,7 +28043,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -28091,7 +28091,7 @@
      },
      "customer.logins_5d": {
       "now": 14,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -28168,7 +28168,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -28186,7 +28186,7 @@
      },
      "web.confirmed": {
       "now": 80,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -28198,7 +28198,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -28252,7 +28252,7 @@
      },
      "ads.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -28270,7 +28270,7 @@
      },
      "ads.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -28282,7 +28282,7 @@
      },
      "ads.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -28300,13 +28300,13 @@
      },
      "customer.logins_5d": {
       "now": 18,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 5,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -28360,7 +28360,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -28384,7 +28384,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -28402,7 +28402,7 @@
      },
      "social.confirmed": {
       "now": 96,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -28414,7 +28414,7 @@
      },
      "social.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -28444,7 +28444,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 92,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -28456,7 +28456,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -28552,7 +28552,7 @@
      },
      "web.confirmed": {
       "now": 88,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -28564,7 +28564,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -28594,7 +28594,7 @@
      },
      "social.confirmed": {
       "now": 96,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -28606,7 +28606,7 @@
      },
      "social.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -28636,7 +28636,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -28666,13 +28666,13 @@
      },
      "customer.logins_5d": {
       "now": 18,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 2,
-      "usual": 4,
+      "usual": 3,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -28742,7 +28742,7 @@
      },
      "web.confirmed": {
       "now": 91,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -28754,7 +28754,7 @@
      },
      "web.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 2,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -28766,7 +28766,7 @@
      },
      "social.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -28784,7 +28784,7 @@
      },
      "social.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -28796,7 +28796,7 @@
      },
      "social.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -28808,7 +28808,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -28826,7 +28826,7 @@
      },
      "ads.confirmed": {
       "now": 97,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -28838,7 +28838,7 @@
      },
      "ads.dismissed": {
       "now": 3,
-      "usual": 5,
+      "usual": 8,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -28856,7 +28856,7 @@
      },
      "customer.logins_5d": {
       "now": 19,
-      "usual": 15,
+      "usual": 16,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -28932,7 +28932,7 @@
      },
      "web.confirmed": {
       "now": 82,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -28944,7 +28944,7 @@
      },
      "web.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -28956,7 +28956,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -28974,7 +28974,7 @@
      },
      "social.confirmed": {
       "now": 92,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -29028,7 +29028,7 @@
      },
      "ads.dismissed": {
       "now": 0,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -29046,7 +29046,7 @@
      },
      "customer.logins_5d": {
       "now": 11,
-      "usual": 15,
+      "usual": 13,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
@@ -29123,7 +29123,7 @@
      },
      "web.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 91,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -29135,7 +29135,7 @@
      },
      "web.dismissed": {
       "now": 5,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -29165,7 +29165,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -29189,7 +29189,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -29207,7 +29207,7 @@
      },
      "ads.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 93,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -29219,7 +29219,7 @@
      },
      "ads.dismissed": {
       "now": 2,
-      "usual": 5,
+      "usual": 3,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -29237,13 +29237,13 @@
      },
      "customer.logins_5d": {
       "now": 15,
-      "usual": 15,
+      "usual": 14,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 7,
-      "usual": 4,
+      "usual": 5,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -29311,7 +29311,7 @@
      },
      "web.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -29323,7 +29323,7 @@
      },
      "web.dismissed": {
       "now": 6,
-      "usual": 5,
+      "usual": 7,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -29353,7 +29353,7 @@
      },
      "social.confirmed": {
       "now": 95,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -29365,7 +29365,7 @@
      },
      "social.dismissed": {
       "now": 1,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -29395,7 +29395,7 @@
      },
      "ads.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -29407,7 +29407,7 @@
      },
      "ads.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -29425,13 +29425,13 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 12,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 2,
-      "usual": 4,
+      "usual": 6,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -29485,7 +29485,7 @@
      },
      "web.confirmed": {
       "now": 88,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -29497,7 +29497,7 @@
      },
      "web.dismissed": {
       "now": 4,
-      "usual": 5,
+      "usual": 1,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -29509,7 +29509,7 @@
      },
      "social.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 85,
       "unusual": false,
       "unit": "%"
      },
@@ -29527,7 +29527,7 @@
      },
      "social.confirmed": {
       "now": 94,
-      "usual": 95,
+      "usual": 94,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -29539,7 +29539,7 @@
      },
      "social.dismissed": {
       "now": 8,
-      "usual": 5,
+      "usual": 4,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -29551,7 +29551,7 @@
      },
      "ads.runs_ok": {
       "now": 100,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -29657,7 +29657,7 @@
      },
      "web.runs_ok": {
       "now": 99,
-      "usual": 99,
+      "usual": 100,
       "unusual": false,
       "unit": "%"
      },
@@ -29675,7 +29675,7 @@
      },
      "web.confirmed": {
       "now": 100,
-      "usual": 95,
+      "usual": 96,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -29687,7 +29687,7 @@
      },
      "web.dismissed": {
       "now": 12,
-      "usual": 5,
+      "usual": 0,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -29759,7 +29759,7 @@
      },
      "ads.confirmed": {
       "now": 93,
-      "usual": 95,
+      "usual": 97,
       "unusual": false,
       "unit": "% of takedowns filed"
      },
@@ -29771,7 +29771,7 @@
      },
      "ads.dismissed": {
       "now": 7,
-      "usual": 5,
+      "usual": 6,
       "unusual": false,
       "unit": "% of alerts"
      },
@@ -29789,13 +29789,13 @@
      },
      "customer.logins_5d": {
       "now": 16,
-      "usual": 15,
+      "usual": 12,
       "unusual": false,
       "unit": "logins in 5 working days"
      },
      "customer.waiting": {
       "now": 4,
-      "usual": 4,
+      "usual": 6,
       "unusual": false,
       "unit": "alerts waiting on their reviewer"
      }
@@ -30111,6 +30111,13 @@
  "rules": {
   "right": 157,
   "of": 160
+ },
+ "rules_without_public_list": 156,
+ "days_to_notice": {
+  "1": 5,
+  "2": 12,
+  "3": 14,
+  "faults": 14
  },
  "volume_alarm": {
   "alarms": 66,

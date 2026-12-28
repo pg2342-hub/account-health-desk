@@ -1,4 +1,4 @@
-"""The autumn we replay: which faults are planted, which changes are harmless, which mornings are checked."""
+"""The season we replay: which faults are planted, which changes are harmless, which mornings are checked."""
 
 from __future__ import annotations
 

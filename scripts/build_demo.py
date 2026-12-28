@@ -89,10 +89,16 @@ def main() -> None:
         "The first version of the routing filed that ticket. I changed it, so a gap with no settings change or broken line behind it now goes to a person."
         if wrong
         else "No wrong calls in these runs.",
-        "RULES": f"Sorting broken from quiet turned out to be mostly a measuring problem. Once the outside count was in place, a dozen "
-        f"plain if statements got {res['rules']['right']} of {res['rules']['of']} right. What they cannot do is say which settings change caused a gap, "
-        f"ignore a harmless one, or write the ticket and the note. That is the part Claude does here, on {res['sent_to_claude']} of "
-        f"{res['checked']} account mornings, for ${res['cost_usd_all_runs'] / len(runs):.2f} a season.",
+        "RULES": f"Sorting broken from quiet turned out to be mostly a measuring problem. A dozen plain if statements get "
+        f"{res['rules']['right']} of {res['rules']['of']} right, and {res['rules_without_public_list']} without the public list. The list catches three "
+        f"faults those rules would miss and raises two false alarms. What rules cannot do is say which settings change caused a gap, ignore a "
+        f"harmless one, or write the ticket and the note. That is the part Claude does here, on the {res['sent_to_claude']} account mornings with "
+        f"something out of range, for ${res['cost_usd_all_runs'] / len(runs):.2f} a season.",
+        "SPEED": f"These mornings fall on the third day of each fault. Replayed day by day, a line on our side is out of range for "
+        f"{res['days_to_notice']['1']} of {res['days_to_notice']['faults']} faults after one day, {res['days_to_notice']['2']} after two, and "
+        f"{res['days_to_notice']['3']} after three, because the desk averages three days to avoid false alarms.",
+        "READ": f"{res['checked'] - res['sent_to_claude']} of the {res['checked']} account mornings had every line in range, so code logged them as normal "
+        f"without asking Claude.",
         "START": season.MORNINGS.index("2026-07-10"),
         "STARTA": 2,
         "DATA": clean(json.dumps(data, separators=(",", ":"), ensure_ascii=False)).replace("</", "<\\/"),

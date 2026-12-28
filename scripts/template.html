@@ -68,8 +68,10 @@
 <div class="legend"><span><i></i>Normal</span><span><i class="c-real"></i>Really quieter, logged</span><span><i class="c-file"></i>Our fault, ticket filed</span><span><i class="c-hold"></i>Note held for approval</span><span><i class="c-person"></i>Sent to a person</span></div>
 
 <h2 id="results">What it got right and wrong</h2>
-<div class="scroll"><table class="t"><thead><tr><th>Run</th><th>Right call</th><th>Broken monitoring missed</th><th>Tickets filed by mistake</th><th>Real cause named</th></tr></thead><tbody>@@RUNS@@</tbody></table></div>
+<div class="scroll"><table class="t"><thead><tr><th>Run</th><th>Right call</th><th>Broken monitoring missed</th><th>Tickets filed by mistake</th><th>Ticket points at the planted fault</th></tr></thead><tbody>@@RUNS@@</tbody></table></div>
+<p>@@READ@@</p>
 <p>@@ALARM@@</p>
+<p>@@SPEED@@</p>
 <p>@@WRONG@@</p>
 <h2 id="rules">Where the model earns its place</h2>
 <p>@@RULES@@</p>
@@ -125,7 +127,7 @@ function render(){
  const it=item(m,sel),key=m+'-'+sel,ks=Object.keys(it.ev).filter(k=>it.unusual.includes(k)||k.startsWith(it.ch+'.')&&/alerts|runs_ok|scanned|parse|supply|caught/.test(k));
  let h=`<h3>${esc(D.accounts[sel])}</h3>`+chart(it)+`<h4>Last 3 working days against the 20 before</h4><div class="ev"><span class="h">Line</span><span class="h r">Now</span><span class="h r">Usual</span>${ks.map(k=>{const u=it.unusual.includes(k)?' out':'';return `<span class="${u}">${esc(name(k))}${u?' (out of range)':''}</span><span class="r${u}">${it.ev[k][0]??'none'}</span><span class="r">${it.ev[k][1]??'none'}</span>`}).join('')}</div>`;
  h+=`<p>${it.chg.length?'Changed this week: '+it.chg.map(c=>esc(`${c.what} (${c.channel}, ${c.day})`)).join('; ')+'.':'No settings changed this week.'}</p>`;
- if(it.unusual.length&&!open.has(key))h+=`<h4>What happened here?</h4><div class="guess"><button class="btn" data-g="fine">Nothing broke</button><button class="btn" data-g="broke">Our monitoring broke</button><button class="btn" data-g="person">Someone should hear about it</button></div>`;
+ if(it.unusual.length&&!open.has(key))h+=`<h4>What happened here?</h4><div class="guess"><button class="btn" data-g="fine">Nothing to do</button><button class="btn" data-g="broke">Our monitoring broke</button><button class="btn" data-g="person">Someone should hear about it</button></div>`;
  else h+=answer(it,key,guess[key]);
  $('detail').innerHTML=h;
  document.querySelectorAll('.cell').forEach(c=>c.setAttribute('aria-pressed',String(+c.dataset.m===m&&+c.dataset.a===sel)))}

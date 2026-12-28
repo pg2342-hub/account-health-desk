@@ -88,7 +88,7 @@ def cost(raw: dict) -> float:
 
 
 CAUSE = {
-    "collector_down": ("collector", "run"),
+    "collector_down": ("no successful", "0%", "0 pages", "stopped", "not running"),
     "terms_trimmed": ("38 to 15", "search terms", "term list", "shortened"),
     "platform_layout": ("layout", "markup", "structure", "format", "parse"),
     "threshold_raised": ("threshold", "0.85"),
@@ -102,6 +102,23 @@ def names_cause(pack: dict, answer: dict | None) -> bool | None:
         return None
     text = json.dumps((answer or {}).get("ticket") or "").lower()
     return any(w in text for k in kinds for w in CAUSE[k])
+
+
+def days_to_notice() -> dict[int, int]:
+    """Replay every planted internal fault day by day: how many show a line of ours out of range by day 1, 2 and 3?"""
+    supply = load_supply()
+    rows, days = simulate(supply, season.FAULTS), supply["days"]
+    faults = [f for f in season.FAULTS if season.TRUTH[f.kind] == "internal_fault"]
+    out = {}
+    for n in (1, 2, 3):
+        hit = 0
+        for f in faults:
+            day = days[days.index(f.start) + n - 1]
+            who = "a1" if f.account == "*" else f.account
+            un = evidence(rows, [], who, day)["unusual"]
+            hit += any(k.startswith(f.channel + ".") and k != "web.supply" for k in un)
+        out[n] = hit
+    return out | {"faults": len(faults)}
 
 
 def also(pack: dict, answer: dict | None) -> list[str]:
@@ -166,6 +183,8 @@ def score() -> dict:
         items=first,
         tickets=merge_tickets(first),
         rules=dict(right=sum(p["rules"] in p["truth"] for p in all_packs), of=len(all_packs)),
+        rules_without_public_list=sum(rules(p, outside=False) in p["truth"] for p in all_packs),
+        days_to_notice=days_to_notice(),
         volume_alarm=dict(alarms=len(alarms), were_faults=sum("internal_fault" in p["truth"] for p in alarms), faults=len(fault)),
     )
     (OUT / "season.json").write_text(json.dumps(out, indent=1) + "\n")
@@ -186,6 +205,19 @@ if __name__ == "__main__":
         s = score()
         print(
             json.dumps(
-                {k: s[k] for k in ("checked", "sent_to_claude", "cost_usd_all_runs", "runs", "rules", "volume_alarm")}, indent=1
+                {
+                    k: s[k]
+                    for k in (
+                        "checked",
+                        "sent_to_claude",
+                        "cost_usd_all_runs",
+                        "runs",
+                        "rules",
+                        "rules_without_public_list",
+                        "days_to_notice",
+                        "volume_alarm",
+                    )
+                },
+                indent=1,
             )
         )
