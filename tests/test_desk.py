@@ -5,7 +5,7 @@ import pytest
 from desk import season
 from desk.checks import evidence, rules
 from desk.decide import merge_tickets, request, route
-from desk.run import packs
+from desk.run import also, packs
 from desk.world import Fault, events, load_supply, simulate
 
 PACKS = packs()
@@ -114,3 +114,14 @@ def test_healthy_world_has_no_broken_collector_lines():
 def test_rules_read_a_plain_outage():
     rows = simulate(load_supply(), [Fault("collector_down", "a1", *season._run(3))])
     assert rules(evidence(rows, [], "a1", season.MORNINGS[3])) == "internal_fault"
+
+
+def test_unexplained_low_catch_share_goes_to_a_person():
+    p = pick("a6", 10)
+    assert p["unusual"] == ["web.supply", "web.caught"] and not p["changes_last_5_days"]
+    assert route(p, answer("internal_fault", "web", ["web.caught"], TICKET))[0] == "person"
+    assert route(pick("a4", 5), answer("internal_fault", "web", ["web.caught"], TICKET))[0] == "file"
+
+
+def test_second_problem_is_not_lost_behind_the_first():
+    assert "customer.waiting" in also(pick("a6", 13), answer("internal_fault", "ads", ["ads.parse_errors"], TICKET))

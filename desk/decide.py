@@ -100,7 +100,11 @@ def route(pack: dict, answer: dict | None) -> tuple[str, str]:
         if not answer["ticket"]:
             return "person", "It called a fault without writing the ticket."
         ch = answer["channel"]
-        if any(f"{ch}.{m}" in pack["unusual"] for m in OURS):
+        broken = [m for m in OURS if f"{ch}.{m}" in pack["unusual"]]
+        changed = any(c["channel"] == ch for c in pack["changes_last_5_days"])
+        if broken == ["caught"] and not changed:
+            return "person", "We raise fewer alerts than the public list suggests, but nothing on our side explains it."
+        if broken:
             return "file", f"A line we own is out of range on {ch}."
         return "person", "The numbers alone do not prove a fault on our side."
     if not answer["customer_note"]:

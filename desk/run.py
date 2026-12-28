@@ -42,16 +42,21 @@ def ask(runs: int = 1) -> None:
     client = anthropic.Anthropic()
     labels = {a["id"]: a["label"] for a in load_supply()["accounts"]}
     todo = [p for p in packs() if p["unusual"]]
+    path = OUT / "answers.json"
+    raw = json.loads(path.read_text()) if path.exists() else {}
+    raw = {k: v for k, v in raw.items() if v.get("answer")}  # keep good answers, ask only for what is missing
     reqs = [
         {"custom_id": f"{p['account']}_{p['day']}_r{r}", "params": request(p, p["same"], labels[p["account"]])}
         for p in todo
         for r in range(1, runs + 1)
+        if f"{p['account']}_{p['day']}_r{r}" not in raw
     ]
+    if not reqs:
+        return print("nothing to ask")
     batch = client.messages.batches.create(requests=reqs)
     print(batch.id, len(reqs), "requests")
     while client.messages.batches.retrieve(batch.id).processing_status != "ended":
         time.sleep(20)
-    raw = {}
     for res in client.messages.batches.results(batch.id):
         if res.result.type != "succeeded":
             raw[res.custom_id] = {"error": res.result.type}
@@ -70,7 +75,7 @@ def ask(runs: int = 1) -> None:
             ),
         }
     OUT.mkdir(exist_ok=True)
-    (OUT / "answers.json").write_text(json.dumps(dict(sorted(raw.items())), indent=1) + "\n")
+    path.write_text(json.dumps(dict(sorted(raw.items())), indent=1) + "\n")
 
 
 def cost(raw: dict) -> float:
@@ -99,6 +104,14 @@ def names_cause(pack: dict, answer: dict | None) -> bool | None:
     return any(w in text for k in kinds for w in CAUSE[k])
 
 
+def also(pack: dict, answer: dict | None) -> list[str]:
+    """Lines out of range outside the channel the answer is about, so a second problem is not lost behind the first."""
+    if not answer or answer.get("channel") is None:
+        return []
+    home = "customer" if answer["channel"] == "account" else answer["channel"]
+    return [k for k in pack["unusual"] if not k.startswith(home + ".") and k not in answer["cites"]]
+
+
 def score() -> dict:
     raw = json.loads((OUT / "answers.json").read_text())
     runs = sorted({int(k.rsplit("_r", 1)[1]) for k in raw})
@@ -114,7 +127,9 @@ def score() -> dict:
                 where, why = route(p, a)
             ok = bool(a) and a["verdict"] in p["truth"]
             right += ok
-            items.append({"pack": p, "answer": a, "route": where, "why": why, "right": ok, "cause": names_cause(p, a)})
+            items.append(
+                {"pack": p, "answer": a, "route": where, "why": why, "right": ok, "cause": names_cause(p, a), "also": also(p, a)}
+            )
             if not ok:
                 wrong.append(
                     {"account": p["account"], "day": p["day"], "said": a and a["verdict"], "truth": p["truth"], "route": where}
