@@ -85,10 +85,11 @@ def main() -> None:
         "ALARM": f"An alarm on alert counts alone would have gone off {alarm['alarms']} times in these {res['mornings']} mornings. "
         f"In {quiet} of them nothing was broken. The {alarm['faults']} account mornings with broken monitoring come from 14 planted faults, two of which hit all eight accounts. The alarm would also have stayed silent on "
         f"{alarm['faults'] - alarm['were_faults']} of those {alarm['faults']} mornings.",
-        "WRONG": f"Wrong in at least one run: {listed}. Fake sites jumped fourfold and our alerts rose less, so the desk suspected a fault. "
-        "The first version of the routing filed that ticket. I changed it, so a gap with no settings change or broken line behind it now goes to a person."
-        if wrong
-        else "No wrong calls in these runs.",
+        "WRONG": (f"Wrong in at least one of these runs: {listed}. " if wrong else "No call was wrong in these runs. ")
+        + "An earlier pass of three runs got 159 of 160 each time: for the online retailer on 2026-07-17, fake sites jumped fourfold, our alerts "
+        "rose less, and the desk suspected a fault. The first version of the routing filed that ticket. I changed it, so a gap with no "
+        "settings change or broken line behind it now goes to a person. I planted these faults and wrote the checks myself, so faults "
+        "nobody thought of would be harder.",
         "RULES": f"Sorting broken from quiet turned out to be mostly a measuring problem. A dozen plain if statements get "
         f"{res['rules']['right']} of {res['rules']['of']} right, and {res['rules_without_public_list']} without the public list. The list catches three "
         f"faults those rules would miss and raises two false alarms. What rules cannot do is say which settings change caused a gap, ignore a "

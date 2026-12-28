@@ -12,15 +12,15 @@ When a brand protection account goes quiet, either the fake sites stopped or the
 
 | | |
 |---|---|
-| Right call | @@R@@ |
+| Right call | 160 of 160 in all three runs (159 in an earlier pass, below). Claude read 85 of them; the rest had every line in range |
 | Broken monitoring missed | 0 of 28 (14 planted faults, two of which hit all 8 accounts) |
 | Tickets | 13 filed, 1 sent to a person for proof, 0 by mistake |
 | Ticket points at the planted fault (keyword check) | 28 of 28 |
-| Claude cost | $0.68 a season, 85 calls |
+| Claude cost | $0.67 a season, 85 calls |
 
 An alarm on alert counts alone went off 66 times, 42 of them with nothing broken, and stayed silent on 4 of the 28 mornings when something was.
 
-The one wrong call, repeated in every run: fake sites jumped fourfold for one account, our alerts rose less, and Claude suspected a fault. The first version of the routing filed that ticket. I then changed the routing so a gap with no settings change or broken line behind it goes to a person.
+The one wrong call came in the earlier pass, in all three of its runs (`results/answers_first_pass.json`): fake sites jumped fourfold for one account, our alerts rose less, and Claude suspected a fault. The first version of the routing filed that ticket. I then changed the routing so a gap with no settings change or broken line behind it goes to a person. I also replaced a few assumed "usual" values with measured ones and asked again, and that is the pass scored above.
 
 **Plain rules do most of the sorting.** A dozen if statements (`rules` in `desk/checks.py`) get 157 of 160, and 156 without the public list, which catches three faults they would miss and raises two false alarms. Claude earns its place by naming which settings change caused a gap, ignoring harmless ones, and writing the ticket and the note.
 
