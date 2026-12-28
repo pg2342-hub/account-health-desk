@@ -1,0 +1,141 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Account health desk</title>
+<meta name="description" content="A morning board that tells an account that went quiet because threats fell from one that went quiet because monitoring broke.">
+<style>
+.head{padding:8px 0 0}.head h1{margin:12px 0 8px}.head .lead{max-width:42em}
+.desk{margin:20px 0 0;border:1px solid var(--rule);border-radius:16px;background:var(--card);overflow:hidden}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;padding:14px 20px;border-bottom:1px solid var(--rule)}
+.bar h2{all:unset;font:300 22px/1.2 var(--serif)}
+.day{display:flex;align-items:center;gap:6px}
+.day button{width:36px;height:36px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);color:var(--ink);font:400 16px/1 var(--sans);cursor:pointer}
+.day button:disabled{opacity:.35;cursor:default}.day span{min-width:8.5em;text-align:center;font:400 14px/1 var(--mono)}
+.panes{display:grid;grid-template-columns:300px minmax(0,1fr)}
+.queue{border-right:1px solid var(--rule);display:grid;align-content:start}
+.acct{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 10px;padding:11px 18px;cursor:pointer;border-bottom:1px solid var(--rule-soft)}
+.acct,.acct[aria-pressed=true],.acct b,.acct[aria-pressed=true] b{color:var(--ink)}.cell[aria-pressed=true]{box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--ink)}
+.acct:hover{background:var(--paper)}.acct[aria-pressed=true]{background:var(--paper)}
+.acct:focus-visible{outline:2px solid var(--green);outline-offset:-2px}
+.acct b{font:500 15px/1.3 var(--sans)}.acct[aria-pressed=true] b{text-decoration:underline;text-underline-offset:4px}
+.acct small{grid-column:1;color:var(--ink-2);font-size:13px}
+.st{grid-row:1/3;grid-column:2;align-self:center;font:500 12px/1 var(--mono);padding:6px 9px;border-radius:999px;border:1px solid var(--rule);white-space:nowrap}
+.st.log{color:var(--ink-2)}.st.file{background:var(--ink);color:var(--paper);border-color:var(--ink)}.st.hold{background:var(--green-wash);color:var(--green);border-color:var(--green-wash)}.st.person{border-style:dashed;border-color:var(--ink)}
+.st.ask{border-color:var(--ink)}
+.detail{background:var(--paper);padding:18px 22px 22px;min-width:0}
+.detail h3{margin:0;font:300 24px/1.2 var(--serif)}.detail h4{margin:18px 0 6px;font:500 14px/1.3 var(--sans)}
+.detail p{margin:6px 0 0;font-size:15px}
+.chart{margin:12px 0 0}.chart svg{display:block;width:100%;height:auto}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;color:var(--ink-2);margin-top:6px}
+.key i{display:inline-block;width:18px;height:0;border-top:2px solid var(--green);vertical-align:4px;margin-right:6px}.key i.o{border-top:2px dashed var(--ink)}
+.ev{display:grid;grid-template-columns:minmax(0,1fr) auto auto;font-size:14px;margin:0}
+.ev>*{padding:5px 0;border-bottom:1px solid var(--rule-soft)}.ev .r{text-align:right;padding-left:18px;font-variant-numeric:tabular-nums}
+.ev .h{color:var(--ink-2);font-size:13px}.ev .out{font-weight:500}
+.guess{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn{min-height:38px;padding:0 15px;border-radius:999px;border:1px solid var(--ink);background:var(--paper);color:var(--ink);font:500 14px/1 var(--sans);cursor:pointer}
+.btn:hover{background:var(--card)}.btn.main{background:var(--ink);color:var(--paper)}.btn:disabled{opacity:.5;cursor:default}
+.ans{margin-top:18px;border:1px solid var(--rule);border-radius:14px;padding:16px 18px;background:var(--card)}
+.ans h4:first-child{margin-top:0}.ans ol{margin:4px 0 0;padding-left:20px;font-size:14px}.ans li{margin:3px 0}
+.ans textarea{box-sizing:border-box;width:100%;min-height:150px;margin-top:6px;padding:12px;border:1px solid var(--rule);border-radius:10px;background:var(--paper);color:var(--ink);font:400 15px/1.5 var(--sans);resize:vertical}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:56px;align-items:start;margin-top:8px}
+.layout h2{scroll-margin-top:24px}
+.side{position:sticky;top:24px;margin-top:64px;display:grid;gap:22px;font-size:14px;color:var(--ink-2)}
+.side h3{margin:0 0 6px;font:500 13px/1.3 var(--sans);color:var(--ink)}.side p{margin:0}
+.side nav a{display:block;padding:5px 0;color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--rule-soft)}.side nav a:hover{color:var(--ink)}
+.side pre{font-size:12px;margin:6px 0 0;white-space:pre-wrap}
+.gridwrap{overflow-x:auto}
+.season{display:grid;grid-template-columns:11em repeat(20,minmax(20px,1fr));gap:4px;min-width:640px;align-items:center;font-size:13px}
+.cell{all:unset;box-sizing:border-box;aspect-ratio:1;border-radius:4px;border:1.5px solid var(--rule);cursor:pointer;background:var(--paper)}
+.cell:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.c-real{background:var(--green-wash);border-color:var(--green)}.c-file{background:var(--ink);border-color:var(--ink)}.c-hold{background:var(--green);border-color:var(--green)}.c-person{border:2px dashed var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:13px;color:var(--ink-2)}.legend i{display:inline-block;width:13px;height:13px;border-radius:3px;border:1.5px solid var(--rule);box-sizing:border-box;margin-right:7px;vertical-align:-2px}
+.legend i.c-person{border:2px dashed var(--ink)}
+@media (max-width:1000px){.layout{grid-template-columns:minmax(0,1fr);gap:0}.side{position:static;margin-top:48px}.panes{grid-template-columns:minmax(0,1fr)}.queue{border-right:0;grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.queue{grid-template-columns:minmax(0,1fr)}.detail{padding:16px}.bar{padding:12px 16px}.acct{padding:10px 16px}}
+.season>span{position:sticky;left:0;background:var(--paper);z-index:1;padding:4px 6px 4px 0}
+@media (max-width:640px){.season{grid-template-columns:7em repeat(20,20px);min-width:0;width:max-content}}
+</style></head><body><main>
+<div class="head"><h1>Account health desk</h1>
+<p class="lead">When a brand protection account goes quiet, either the fake sites stopped or the monitoring did. This desk works out which each morning, files the bug if it is ours, and drafts a note if someone should hear about it.</p></div>
+
+<section class="desk" aria-label="Morning queue">
+<div class="bar"><h2>Work the morning queue</h2><div class="day"><button type="button" id="prev" aria-label="Previous morning">&#8592;</button><span id="date" aria-live="polite"></span><button type="button" id="next" aria-label="Next morning">&#8594;</button></div></div>
+<div class="panes"><div class="queue" id="queue"></div><div class="detail" id="detail"></div></div>
+</section>
+
+<div class="layout"><div class="content">
+<h2 id="season">The whole season</h2>
+<p>@@MORNINGS@@ mornings, 8 accounts. Select any square to open it above.</p>
+<div class="gridwrap"><div class="season" id="grid"></div></div>
+<div class="legend"><span><i></i>Normal</span><span><i class="c-real"></i>Really quieter, logged</span><span><i class="c-file"></i>Our fault, ticket filed</span><span><i class="c-hold"></i>Note held for approval</span><span><i class="c-person"></i>Sent to a person</span></div>
+
+<h2 id="results">What it got right and wrong</h2>
+<div class="scroll"><table class="t"><thead><tr><th>Run</th><th>Right call</th><th>Broken monitoring missed</th><th>Tickets filed by mistake</th><th>Real cause named</th></tr></thead><tbody>@@RUNS@@</tbody></table></div>
+<p>@@ALARM@@</p>
+<p>@@WRONG@@</p>
+<h2 id="rules">Where the model earns its place</h2>
+<p>@@RULES@@</p>
+
+<h2 id="how">How a morning is decided</h2>
+<ol>
+<li><b>Measure.</b> Code compares the last 3 working days with the 20 before, on web, social and ads: alerts, scans, parsing, takedowns, and how often the customer's reviewer shows up.</li>
+<li><b>Check against something outside.</b> Web alerts are compared with a public list of fake sites the desk does not control. If the list fell too, the quiet is real. If it did not, something is being missed, even when the alert count looks normal.</li>
+<li><b>Explain.</b> Claude reads only the accounts with a line out of range, says what happened, and writes the ticket or the note.</li>
+<li><b>Route.</b> Code files a ticket only when a line on our side backs it up. Anything a customer or their account owner would read waits for approval. The rest goes to a person or into the log.</li>
+</ol>
+</div>
+<aside class="side" aria-label="About this build">
+<nav aria-label="On this page"><a href="#season">The whole season</a><a href="#results">Right and wrong</a><a href="#rules">Where the model earns its place</a><a href="#how">How a morning is decided</a></nav>
+<div><h3>Data</h3><p>The fake-site counts are real: sites confirmed per working day, April to September 2026, from <a href="https://github.com/JPCERTCC/phishurl-list">JPCERT/CC's public phishing list</a>, for its eight most impersonated steady brands, shown here by industry only. Those brands are not customers. The accounts, collectors, alerts, reviewers, settings changes and every fault are invented, with the faults planted so the right answer is known.</p></div>
+<div><h3>Run it yourself</h3><p>Python 3.11 or later. No key needed to rebuild the evidence and the scores.</p><pre>python -m desk.run packs
+python -m desk.run score</pre></div>
+<div><a class="pill" href="https://github.com/pg2342-hub/account-health-desk">Code on GitHub</a></div>
+</aside></div>
+</main>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),$=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const GROUP={normal:'fine',real_quiet:'fine',real_surge:'person',internal_fault:'broke',customer_question:'person',customer_risk:'person',customer_update:'person'};
+const SAID={normal:'Nothing is wrong',real_quiet:'Really quieter, there was less to find',real_surge:'Really busier, there was more to find',internal_fault:'Our monitoring broke',customer_question:'Only the customer can answer this',customer_risk:'The customer has gone quiet',customer_update:'Takedowns are slower, and the customer should know'};
+const LABEL={log:'Logged',file:'Ticket filed',hold:'Note held',person:'To a person'};
+const NAMES={alerts:'alerts a day',runs_ok:'collector runs that worked, %',scanned:'pages scanned a day',parse_errors:'pages it could not read, %',confirmed:'takedowns confirmed, %',hours_to_confirm:'hours to confirm a takedown',dismissed:'alerts the customer dismissed, %',supply:'fake sites a day on the public list',caught:'our alerts as % of the public list',logins_5d:'reviewer logins, 5 days',waiting:'alerts waiting on their reviewer'};
+const name=k=>{const[a,b]=k.split('.');const t=(a==='customer'||b==='supply'||b==='caught'?'':a+' ')+NAMES[b];return t[0].toUpperCase()+t.slice(1)};
+let m=@@START@@,sel=@@STARTA@@;const open=new Set([m+'-'+sel]),done={};
+const item=(i,a)=>D.items[i*8+a];
+function move(it){const c=it.ch;const e=it.ev[c+'.alerts'];return `${c[0].toUpperCase()+c.slice(1)} alerts ${e[0]} a day, usually ${e[1]}`}
+function chart(it){
+ const s=D.series[it.a][it.ch],n=D.dayIndex[it.m],from=n-22,W=640,H=165,L=34,R=8,T=12,B=24;
+ const al=s.slice(from,n+1),su=it.ch==='web'?D.supply[it.a].slice(from,n+1):null;
+ const max=Math.max(5,...al,...(su||[])),x=i=>L+i*(W-L-R)/22,y=v=>T+(1-v/max)*(H-T-B);
+ const path=v=>v.map((q,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(q).toFixed(1)).join('');
+ const x0=x(19.5);
+ return `<div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Daily ${it.ch} alerts over 23 working days${su?' beside the public list of fake sites':''}"><rect x="${x0}" y="${T}" width="${W-R-x0}" height="${H-T-B}" fill="var(--green-wash)"/><line x1="${L}" x2="${W-R}" y1="${y(0)}" y2="${y(0)}" stroke="var(--rule)"/><text x="${L-6}" y="${y(max)+8}" text-anchor="end" font-size="12" fill="var(--ink-2)">${max}</text><text x="${L-6}" y="${y(0)}" text-anchor="end" font-size="12" fill="var(--ink-2)">0</text>${su?`<path d="${path(su)}" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-dasharray="4 4"/>`:''}<path d="${path(al)}" fill="none" stroke="var(--green)" stroke-width="2.4" stroke-linejoin="round"/><text x="${L}" y="${H-6}" font-size="12" fill="var(--ink-2)">${D.days[from]}</text><text x="${W-R}" y="${H-6}" text-anchor="end" font-size="12" fill="var(--ink-2)">last 3 days</text></svg></div><div class="key"><span><i></i>Our ${it.ch} alerts</span>${su?'<span><i class="o"></i>Fake sites on the public list</span>':'<span>No outside count exists for this channel</span>'}</div>`}
+function answer(it,key,g){
+ const a=it.ans;let h='<div class="ans">';
+ if(g){const right=GROUP[it.truth[0]]===g||it.truth.some(t=>GROUP[t]===g);h+=`<p style="margin:0 0 12px"><b>${right?'You called it.':'Not this one.'}</b> ${it.planted?'What was planted: '+esc(it.planted)+'.':'Nothing was planted here, so the change is real.'}</p>`}
+ h+=`<h4>${esc(a?SAID[a.verdict]:'Every line is in range')}</h4><p>${esc(a?a.summary:'The desk did not ask Claude about this account today.')}</p>`;
+ if(a&&!it.right)h+=`<p><b>The desk was wrong here.</b> Nothing was broken.</p>`;
+ if(it.also.length)h+=`<p>Also out of range: ${it.also.map(k=>esc(name(k).toLowerCase())).join(', ')}.</p>`;
+ if(it.route==='person')h+=`<p>Sent to a person. ${esc(it.why)}</p>`;
+ if(a&&a.ticket&&it.route!=='log'){const t=a.ticket;h+=`<h4>${it.route==='file'?'Ticket filed':'Draft ticket, not filed'}: ${esc(t.title)}</h4><p>${esc(t.suspected_cause)}</p><details><summary>Steps, expected and seen</summary><ol>${t.steps.map(s=>'<li>'+esc(s)+'</li>').join('')}</ol><p><b>Expected.</b> ${esc(t.expected)}</p><p><b>Seen.</b> ${esc(t.seen)}</p></details>`}
+ if(a&&a.customer_note&&it.route==='hold'){const d=done[key];h+=`<h4><label for="note">${a.verdict==='customer_risk'?'Note to the account owner':'Note to the customer'}, held for approval</label></h4><textarea id="note" ${d?'readonly':''}>${esc(d?d.text:a.customer_note)}</textarea><div class="guess"><button class="btn main" data-do="Approved" ${d?'disabled':''}>Approve</button><button class="btn" data-do="Discarded" ${d?'disabled':''}>Discard</button></div>${d?`<p role="status">${d.what}. This page sends nothing.</p>`:''}`}
+ return h+'</div>'}
+function render(){
+ $('date').textContent=D.mornings[m];$('prev').disabled=m===0;$('next').disabled=m===D.mornings.length-1;
+ $('queue').innerHTML=D.accounts.map((n,a)=>{const it=item(m,a),o=open.has(m+'-'+a)||!it.unusual.length;return `<button type="button" class="acct" data-a="${a}" aria-pressed="${a===sel}"><b>${esc(n)}</b><small>${it.unusual.length?move(it):'All lines in range'}</small><span class="st ${o?it.route:'ask'}">${o?(it.unusual.length?LABEL[it.route]:'Normal'):'Your call'}</span></button>`}).join('');
+ const it=item(m,sel),key=m+'-'+sel,ks=Object.keys(it.ev).filter(k=>it.unusual.includes(k)||k.startsWith(it.ch+'.')&&/alerts|runs_ok|scanned|parse|supply|caught/.test(k));
+ let h=`<h3>${esc(D.accounts[sel])}</h3>`+chart(it)+`<h4>Last 3 working days against the 20 before</h4><div class="ev"><span class="h">Line</span><span class="h r">Now</span><span class="h r">Usual</span>${ks.map(k=>{const u=it.unusual.includes(k)?' out':'';return `<span class="${u}">${esc(name(k))}${u?' (out of range)':''}</span><span class="r${u}">${it.ev[k][0]??'none'}</span><span class="r">${it.ev[k][1]??'none'}</span>`}).join('')}</div>`;
+ h+=`<p>${it.chg.length?'Changed this week: '+it.chg.map(c=>esc(`${c.what} (${c.channel}, ${c.day})`)).join('; ')+'.':'No settings changed this week.'}</p>`;
+ if(it.unusual.length&&!open.has(key))h+=`<h4>What happened here?</h4><div class="guess"><button class="btn" data-g="fine">Nothing broke</button><button class="btn" data-g="broke">Our monitoring broke</button><button class="btn" data-g="person">Someone should hear about it</button></div>`;
+ else h+=answer(it,key,guess[key]);
+ $('detail').innerHTML=h;
+ document.querySelectorAll('.cell').forEach(c=>c.setAttribute('aria-pressed',String(+c.dataset.m===m&&+c.dataset.a===sel)))}
+const guess={};
+$('queue').onclick=e=>{const b=e.target.closest('.acct');if(b){sel=+b.dataset.a;render();$('queue').querySelector(`[data-a="${sel}"]`).focus({preventScroll:true});if(innerWidth<=1000)$('detail').scrollIntoView({behavior:'smooth',block:'start'})}};
+$('detail').onclick=e=>{const k=m+'-'+sel,g=e.target.dataset.g,d=e.target.dataset.do;if(g){guess[k]=g;open.add(k);render()}if(d){done[k]={what:d,text:$('note').value};render()}};
+$('prev').onclick=()=>go(m-1);$('next').onclick=()=>go(m+1);
+function go(i){m=i;const first=D.accounts.findIndex((_,a)=>item(m,a).unusual.length);sel=first<0?0:first;render()}
+const cls=it=>it.route==='log'?(it.ans&&it.ans.verdict==='real_quiet'?'c-real':''):'c-'+it.route;
+$('grid').innerHTML=D.accounts.map((n,a)=>`<span>${esc(n)}</span>`+D.mornings.map((d,i)=>{const it=item(i,a);return `<button type="button" class="cell ${cls(it)}" data-m="${i}" data-a="${a}" title="${esc(n)}, ${d}" aria-label="${esc(n)}, ${d}: ${it.unusual.length?LABEL[it.route]:'normal'}"></button>`}).join('')).join('');
+$('grid').onclick=e=>{const c=e.target.closest('.cell');if(!c)return;m=+c.dataset.m;sel=+c.dataset.a;open.add(m+'-'+sel);render();document.querySelector('.desk').scrollIntoView({behavior:'smooth'})};
+render();
+</script></body></html>
