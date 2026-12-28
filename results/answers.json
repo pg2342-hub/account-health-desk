@@ -1,0 +1,2273 @@
+{
+ "a1_2026-05-22_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "social",
+   "cites": [
+    "social.alerts",
+    "social.scanned",
+    "social.runs_ok",
+    "social.parse_errors"
+   ],
+   "summary": "Social alerts fell to 4.7 a day from a usual 12.6, most likely because there was less to find: our collectors ran normally (99% of runs OK), scanned about as many pages as usual (2,765 a day against 2,685) and showed no rise in parse errors. No configuration changed in the last 5 days and no other account shows the same drop, which makes a fault on our side unlikely, though social has no outside count to confirm it.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1497,
+   "output_tokens": 391
+  }
+ },
+ "a1_2026-05-29_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.caught",
+    "web.alerts",
+    "web.scanned",
+    "web.runs_ok",
+    "web.parse_errors"
+   ],
+   "summary": "Web alerts fell from 10.8 to 4.7 a day because there were fewer fake sites to find: the outside public list also dropped, from 11.7 to 4.0 a day. We still raised alerts at 117% of the list's count (usually 92%), our web scanning is running normally, and 5 of the 8 accounts show an unusual public list count today too.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1516,
+   "output_tokens": 199
+  }
+ },
+ "a1_2026-06-05_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "social",
+   "cites": [
+    "social.parse_errors",
+    "social.alerts",
+    "social.runs_ok",
+    "social.scanned"
+   ],
+   "summary": "Our social collector is still fetching pages, but about half of them (49.8%, usually 1.35%) can no longer be read, so social alerts fell from 11.0 to 4.7 a day, and all 8 accounts show the same thing. Web alerts also fell, but the outside public list of fake sites dropped too (11.2 to 2.0 a day), so that part is a real quiet spell and not a fault.",
+   "ticket": {
+    "title": "Social collector: parse errors at 49.8% on all 8 accounts, alerts down by more than half",
+    "steps": [
+     "Open Card issuer A, social channel, for the 3 working days before the morning of 2026-06-05 and compare them with the 20 working days before.",
+     "Check social.runs_ok (99%, usual 99%) and social.scanned (2222 pages a day, usual 2684.5, not flagged as unusual): runs finish and pages are still fetched.",
+     "Check social.parse_errors: 49.8%, usual 1.35%.",
+     "Check social.alerts: 4.7 a day, usual 11.0.",
+     "Repeat for the other accounts: all 8 show the same unusual parse error and alert lines.",
+     "Take a sample of social pages that failed to parse and compare their structure with what the parser expects."
+    ],
+    "expected": "Social parse errors near 1.35% and about 11 social alerts a day for this account.",
+    "seen": "Social parse errors at 49.8% and 4.7 alerts a day, while runs still report 99% OK. The same two lines are unusual on all 8 accounts.",
+    "suspected_cause": "Suspected, not confirmed: a social platform changed its page layout or response format, or a shared parser change on our side broke reading of those pages. The only recent configuration change listed is a web search terms edit on 2026-06-03, which would not explain social parse errors across all 8 accounts."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1618,
+   "output_tokens": 656
+  }
+ },
+ "a1_2026-06-12_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.alerts",
+    "web.supply",
+    "web.caught",
+    "web.scanned",
+    "web.dismissed"
+   ],
+   "summary": "Web alerts roughly doubled to 16 a day from a usual 8.2, and the outside public list of fake sites also rose, to 15 a day from 9.2, so there really was more to find. Our page scanning was steady, our share of the public list held up (107% against 90%), and only 10% of alerts were dismissed, so this does not look like a fault or a flood of false alarms.",
+   "ticket": null,
+   "customer_note": "Over the last three working days we have seen more fake websites using your brand: about 16 web alerts a day, compared with a usual 8. A separate public list of fake sites shows a similar rise, so this looks like a real increase in activity. Our scanning is running normally, and takedowns are being confirmed at the usual rate. Six alerts are currently waiting for your reviewer; approving or dismissing them will let us act on the genuine ones."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1501,
+   "output_tokens": 333
+  }
+ },
+ "a1_2026-06-19_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.scanned",
+    "web.runs_ok",
+    "web.parse_errors"
+   ],
+   "summary": "Web alerts fell from about 7.8 to 1.3 a day because there were fewer fake sites to find: the outside public list, which does not depend on our collectors, fell from 8.1 to 0.3 a day for this brand. Our web collectors look healthy (99% of runs fine, 880 pages a day against a usual 913, few parse errors), and we still raised more alerts than the list had sites, so nothing suggests we are missing things.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1520,
+   "output_tokens": 225
+  }
+ },
+ "a1_2026-06-26_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.scanned",
+    "web.runs_ok"
+   ],
+   "summary": "Web alerts eased from 6.3 to 3.7 a day because there was less to find: the public list, which is measured outside our collectors, fell from 5.9 to 1.3 fake sites of this brand a day. Our side looks healthy, with 99% of runs succeeding, page scans near their usual level (878 against 907.5 a day) and web alerts still above the public list count, so nobody needs to act.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1500,
+   "output_tokens": 394
+  }
+ },
+ "a1_2026-07-17_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "customer_update",
+   "channel": "social",
+   "cites": [
+    "social.hours_to_confirm",
+    "social.confirmed"
+   ],
+   "summary": "Social platforms are taking much longer to confirm this customer's takedowns: about 60 hours instead of the usual 14, with 33% of filed takedowns confirmed instead of 95%. Our social scanning and alerts are at normal levels and there were no recent configuration changes, so the delay looks to be on the platform side, although the data does not name the platform or the reason.",
+   "ticket": null,
+   "customer_note": "Hello, takedowns of fake social media content using your brand are taking longer than usual to be confirmed. Over the last three working days, confirmation took about 60 hours, compared with around 14 normally, and 33% of the takedowns filed have been confirmed, compared with 95% normally. The delay appears to be at the platform stage, after we file. Some reported content may therefore stay visible for longer. We are still finding and reporting new cases at the normal rate, and web and ads takedowns are not affected."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1534,
+   "output_tokens": 544
+  }
+ },
+ "a1_2026-08-10_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "ads",
+   "cites": [
+    "ads.parse_errors",
+    "ads.alerts",
+    "ads.scanned",
+    "ads.runs_ok"
+   ],
+   "summary": "Ads alerts fell from about 4.8 to 1.3 a day because our system can no longer read almost half of the ad pages it collects: parse errors rose from 1.55% to 45.2%. The collector is still running and fetching a near-normal number of pages, and all 8 accounts show the same two unusual lines, so this is a shared fault on our side rather than fewer fake ads.",
+   "ticket": {
+    "title": "Ads parse errors at 45.2% on all 8 accounts, ads alerts down by about 73%",
+    "steps": [
+     "Open the ads channel for Card issuer A on the morning of 2026-08-10 and compare the last 3 working days with the 20 before.",
+     "Check ads.parse_errors: 45.2% now against 1.55% usually.",
+     "Check ads.alerts: 1.3 a day now against 4.8 usually.",
+     "Confirm that collection still works: ads.runs_ok is 97% (usually 99%) and ads.scanned is 680 pages a day (usually 731.5).",
+     "Check the other accounts: all 8 of 8 show the same unusual ads.parse_errors and ads.alerts lines.",
+     "Take a sample of ad pages that failed to parse in the last 3 working days and compare their structure with pages that parsed correctly before."
+    ],
+    "expected": "Ads parse errors near 1.55% and about 4.8 ads alerts a day, given that page collection is close to its usual level.",
+    "seen": "Ads parse errors at 45.2% and only 1.3 ads alerts a day, while runs and pages scanned are close to usual. The same two lines are unusual on all 8 accounts. Web and social parse errors are normal.",
+    "suspected_cause": "Suspected, not confirmed: the ad source changed its page layout or format and our shared ads parser no longer reads many of the pages. No configuration changes are recorded for this account in the last 5 days, so a change there is unlikely; an unlisted change to the shared parser should still be ruled out."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1526,
+   "output_tokens": 706
+  }
+ },
+ "a1_2026-08-25_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "web",
+   "cites": [
+    "web.caught",
+    "web.supply",
+    "web.alerts"
+   ],
+   "summary": "Fake sites of this brand on the public list rose from about 5.8 to 18.7 a day, but our web alerts stayed near their usual level (4.7 a day against 5.7), so our alerts now equal only 25% of the list instead of 97%. The collectors look healthy and no other account shows this drop, so we suspect the web match threshold, raised on 2026-08-21, is hiding real fakes.",
+   "ticket": {
+    "title": "Card issuer A: web alerts did not rise with a threefold increase in fake sites, possibly due to match threshold change",
+    "steps": [
+     "Open Card issuer A, web channel, and compare the last 3 working days before the morning of 2026-08-25 with the 20 working days before them.",
+     "Compare the public list with our alerts: the list rose from 5.8 to 18.7 fake sites a day, while web alerts went from 5.7 to 4.7 a day.",
+     "Check the collectors: 99% of runs succeeded (usual 99%), 774 pages were scanned a day (usual 900, within the normal range) and parse errors were 1.9% (usual 1.3%, within the normal range).",
+     "Look at the configuration change on 2026-08-21, when the web match threshold went from 0.62 to 0.85.",
+     "Take the sites on the public list since 2026-08-21 that have no alert, and check whether each was scanned and what match score it got.",
+     "Re-score those pages at 0.62 and at 0.85, and count how many would raise an alert at each setting."
+    ],
+    "expected": "Web alerts rise with the public list and stay near the usual 97% of it, which would be about 18 alerts a day at the current level.",
+    "seen": "Web alerts are 4.7 a day, or 25% of the public list. The list is also unusually high for 5 of the 8 accounts, but only this account shows the drop in share caught.",
+    "suspected_cause": "Suspected, not confirmed: raising the web match threshold from 0.62 to 0.85 on 2026-08-21 means real fake sites scoring between the two values no longer raise alerts. The timing, the healthy collector figures and the fact that only this account is affected all fit. The match scores of the missed sites would confirm it or rule it out."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1571,
+   "output_tokens": 969
+  }
+ },
+ "a1_2026-09-25_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.scanned",
+    "web.runs_ok",
+    "web.parse_errors"
+   ],
+   "summary": "Web alerts fell from 9.9 to 1.7 a day because there were fewer fake sites to find: the public list, which is measured outside our collectors, fell from 13.2 to 0.7 a day for this brand. Our web collectors look healthy, with scans, successful runs and parse errors all at their usual levels, and 5 of the 8 accounts show the same drop in both alerts and the public list.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1520,
+   "output_tokens": 213
+  }
+ },
+ "a2_2026-05-29_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.dismissed",
+    "web.confirmed"
+   ],
+   "summary": "Web alerts rose to 29.3 a day from a usual 6.7 because there really are more fake sites: the public list, which is measured outside our collectors, rose to 37.0 a day from 6.4. The alerts look genuine, since the reviewer dismisses only 6% of them (usually 5%), and takedowns are still being confirmed at the normal rate (94%).",
+   "ticket": null,
+   "customer_note": "Over the last three working days we have seen a sharp rise in fake websites using your brand. We raised about 29 web alerts a day, compared with about 7 normally. A public list kept by a national response team shows a similar rise, so this is a real increase in activity. Takedowns are being confirmed at the usual rate and speed. You will see more web alerts to review than normal, and reviewing them promptly helps takedowns move quickly."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1516,
+   "output_tokens": 324
+  }
+ },
+ "a2_2026-06-05_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "social",
+   "cites": [
+    "social.parse_errors",
+    "social.alerts",
+    "social.scanned",
+    "social.runs_ok"
+   ],
+   "summary": "Social alerts fell from 18.2 to 8.3 a day because half of the social pages we collect (50%, usually 1.3%) can no longer be read properly. Collection runs and page counts are close to usual and all 8 accounts show the same two unusual lines, so this points to a shared fault on our side, not fewer fakes to find.",
+   "ticket": {
+    "title": "Social parse errors at 50% on all 8 accounts, alerts down by more than half",
+    "steps": [
+     "Open the social channel for Card issuer B on the morning of 2026-06-05 and compare the last 3 working days with the 20 before.",
+     "Check collection: runs completed are 99% (usual 99%) and pages scanned are 2355 a day (usual 2649), so pages are still being fetched.",
+     "Check parse errors: 50.0% of pages now, against a usual 1.3%.",
+     "Check social alerts: 8.3 a day now, against a usual 18.2.",
+     "Repeat for the other accounts: all 8 show the same unusual social parse errors and social alerts.",
+     "Take a sample of social pages that failed to parse and compare them with pages that parsed correctly."
+    ],
+    "expected": "Social parse errors near 1.3% and about 18.2 social alerts a day.",
+    "seen": "Social parse errors at 50.0% and 8.3 social alerts a day, while runs still report 99% success. Web and ads parse errors are at their usual levels.",
+    "suspected_cause": "Suspected, not confirmed: a social platform changed its page layout or response format and our shared social parser no longer reads about half of the pages. No configuration changes were recorded for this account in the last 5 days, so a configuration change looks less likely. An unrecorded parser release on our side should also be ruled out."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1526,
+   "output_tokens": 623
+  }
+ },
+ "a2_2026-06-19_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.caught",
+    "web.alerts",
+    "web.scanned",
+    "web.runs_ok"
+   ],
+   "summary": "Web alerts fell from 13.6 to 6.7 a day because there were fewer fake sites to find: the independent public list fell from 15.5 to 7.0 a day over the same period. Our web alerts equal 95% of that list (usually 87%), and the collectors are running and scanning pages at normal levels, so we are not missing things.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1516,
+   "output_tokens": 184
+  }
+ },
+ "a2_2026-07-03_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "ads",
+   "cites": [
+    "ads.runs_ok",
+    "ads.scanned",
+    "ads.alerts"
+   ],
+   "summary": "Our ads collector has stopped working for this account: successful runs fell from 99% to 0%, pages scanned from about 705 a day to 0, and ads alerts from 6.7 a day to 0, so the silence is ours and does not mean there were no fake ads. Separately, web alerts rose from 10.8 to 31.7 a day, which looks like a real surge because the public list of fake sites rose from 11.3 to 37 a day and we are still catching most of them (86%).",
+   "ticket": {
+    "title": "Ads collector has no successful runs for Card issuer B, so no ads are scanned",
+    "steps": [
+     "Open the ads collector run history for Card issuer B for the 3 working days up to 2026-07-03 and compare it with the 20 working days before.",
+     "Check successful runs: 0% now, 99% usually.",
+     "Check pages scanned: 0 a day now, 704.5 a day usually.",
+     "Check ads alerts: 0 a day now, 6.7 a day usually.",
+     "Compare with the other accounts: this is the only one of 8 showing these unusual ads lines today.",
+     "Look at the scheduler and run logs for this account to see whether runs are failing or not starting at all."
+    ],
+    "expected": "About 99% of ads runs succeed, scanning about 705 pages a day and raising about 7 alerts a day.",
+    "seen": "0% of ads runs succeed, no pages are scanned and no ads alerts are raised. Web and social collectors for the same account are running normally (99% and 97% successful runs).",
+    "suspected_cause": "Suspected, not confirmed: a problem specific to this account's ads collector, such as its access, credentials or schedule. A fault across all accounts is unlikely because only 1 of 8 is affected. No configuration changes were recorded in the last 5 days, so there is no recorded change to point to. The run logs should show the actual cause."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1588,
+   "output_tokens": 852
+  }
+ },
+ "a2_2026-07-10_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.scanned",
+    "web.runs_ok",
+    "web.parse_errors"
+   ],
+   "summary": "Web alerts fell from 13.2 to 4.3 a day because there were fewer fake sites to find: the public list, which is measured outside our own collectors, fell from 14.4 to 2.0 a day for this brand. Our web collectors look healthy, with 99% of runs succeeding, 962 pages scanned a day and 1.0% parse errors, and we are still raising more alerts than the list shows (217%), so nothing suggests we are missing sites.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1516,
+   "output_tokens": 232
+  }
+ },
+ "a2_2026-07-17_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.scanned",
+    "web.runs_ok"
+   ],
+   "summary": "Web alerts fell from 11.8 to 6.0 a day because there were fewer fake sites to find: the public list, which is measured outside our collectors, fell from 12.3 to 6.0 a day. We still caught 100% of that list, and page scans and collector runs were at their usual levels, so the 10-minute schedule change on 15 July does not appear to have caused the drop.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1570,
+   "output_tokens": 198
+  }
+ },
+ "a2_2026-07-27_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.scanned",
+    "web.runs_ok"
+   ],
+   "summary": "Web alerts fell from about 10.8 to 4.7 a day because there were fewer fake sites to find: the public list, which is measured outside our collectors, fell from 11.2 to 3.3 a day for this brand. Our collectors scanned as many pages as usual, our alerts did not fall as a share of the list, and 4 of the 8 accounts show the same drop in both lines.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1516,
+   "output_tokens": 200
+  }
+ },
+ "a2_2026-08-03_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "customer_question",
+   "channel": "web",
+   "cites": [
+    "web.dismissed",
+    "web.alerts",
+    "web.supply",
+    "web.caught"
+   ],
+   "summary": "Web alerts doubled to 18 a day (usually 8.8), but the customer's reviewer is dismissing 61% of them (usually 5%) and the public list of fake sites did not rise (6 a day against 8.9), so the extra alerts are probably not new fakes. They may be the customer's own or a partner's new sites, which only the customer can confirm; three other accounts also have unusual web alerts today, but none of them shows the jump in dismissals.",
+   "ticket": null,
+   "customer_note": "Hello, over the last three working days we raised about 18 web alerts a day for your brand, up from about 9. Your reviewer dismissed around 61% of them, compared with the usual 5%. Have you or a partner recently launched any new websites, campaign pages or domains that use your brand? If so, please send us the addresses so we can recognise them as genuine. If not, could you tell us why these alerts were dismissed? Thank you."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1520,
+   "output_tokens": 619
+  }
+ },
+ "a2_2026-08-10_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "ads",
+   "cites": [
+    "ads.parse_errors",
+    "ads.alerts",
+    "ads.scanned",
+    "ads.runs_ok"
+   ],
+   "summary": "Ads alerts fell from 6.5 to 2.0 a day because about half of the ad pages we collect (51.9%, usually 1.4%) can no longer be read by our parser. The collector still runs and scans a normal number of pages, and all 8 accounts show the same two unusual lines, so the fault is on our side and not a drop in fake ads.",
+   "ticket": {
+    "title": "Ads parser failing on about half of pages across all 8 accounts, ads alerts down",
+    "steps": [
+     "Open the ads channel for Card issuer B on the morning of 2026-08-10 and compare the last 3 working days with the 20 before.",
+     "Check that collection looks healthy: ads.runs_ok is 100% (usual 99%) and ads.scanned is 728 pages a day (usual 680.5).",
+     "Check ads.parse_errors: 51.9% now against a usual 1.4%.",
+     "Check ads.alerts: 2.0 a day now against a usual 6.5.",
+     "Repeat for the other accounts: all 8 of 8 show the same unusual ads.parse_errors and ads.alerts lines.",
+     "Take a sample of ad pages that failed to parse and compare their layout with pages that parsed correctly before the errors rose."
+    ],
+    "expected": "Parse errors near 1.4% and about 6.5 ads alerts a day, given that a normal number of pages is being scanned.",
+    "seen": "Parse errors at 51.9% and 2.0 ads alerts a day, while runs and pages scanned are normal. The same two lines are unusual on all 8 accounts.",
+    "suspected_cause": "Suspected, not confirmed: the ad source changed its page layout or response format and our shared ads parser no longer reads part of it. No configuration changes were recorded in the last 5 days, so a recorded setting change is unlikely to be the trigger."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1549,
+   "output_tokens": 662
+  }
+ },
+ "a2_2026-09-08_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.scanned",
+    "web.runs_ok",
+    "web.parse_errors"
+   ],
+   "summary": "Web alerts eased from 5.6 to 3.7 a day, which is still within the usual range, while the outside public list of fake sites for this brand fell much more sharply, from 4.7 to 0.7 a day, so there was less to find. Our side looks healthy: 99% of web runs succeeded, pages scanned were slightly up (948 against 891 a day), parse errors were normal and no configuration changed, so nobody needs to act.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1499,
+   "output_tokens": 544
+  }
+ },
+ "a2_2026-09-15_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "social",
+   "cites": [
+    "social.alerts",
+    "social.dismissed",
+    "social.confirmed",
+    "social.scanned"
+   ],
+   "summary": "Social alerts rose to 49.7 a day from a usual 17.9, and they look like real impersonation: the reviewer still dismisses only 5% of them, and 93% of takedowns filed are confirmed, close to the usual 95%. We scanned about the same number of pages as usual (2,706 a day against 2,526.5) and no configuration changes are recorded in the last 5 days, so the rise does not appear to come from a change on our side.",
+   "ticket": null,
+   "customer_note": "Over the last three working days we have seen more impersonation of your brand on social media: about 50 alerts a day, compared with a usual 18. The share your reviewer dismisses has stayed at its usual 5%, so these look like genuine cases rather than noise. Takedowns are being confirmed at close to the normal rate, in about 13 hours. You may see more alerts than usual waiting for review; approving or dismissing them promptly helps takedowns go out sooner."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1502,
+   "output_tokens": 501
+  }
+ },
+ "a2_2026-09-25_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.scanned",
+    "web.runs_ok"
+   ],
+   "summary": "Web alerts eased from 4.5 to 2.7 a day, a dip still within the usual range, while the independent public list of fake sites for this brand fell from 3.9 to 0.7 a day, and 5 of the 8 accounts show the same drop in that list. Our web collectors look healthy (100% of runs succeeded, 1,029 pages scanned a day against 887.5 usually) and we are still raising more alerts than the list has sites, so there was less to find rather than something we missed.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1496,
+   "output_tokens": 433
+  }
+ },
+ "a3_2026-05-08_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.dismissed",
+    "web.scanned"
+   ],
+   "summary": "Web alerts rose to 9.7 a day from a usual 3.4 because there are more fake sites to find: the public list, which is measured outside our collectors, rose to 11.7 a day from 2.4. Page scanning is steady and the reviewer is dismissing only 3% of alerts, so this is not extra noise from our side.",
+   "ticket": null,
+   "customer_note": "Over the last three working days we have seen more fake websites using your brand: about 10 web alerts a day, compared with a usual 3 to 4. A public list kept by a national response team shows a similar rise, so this looks like a real increase in activity. Takedowns are being confirmed at the usual pace, in about 12 hours. You may see more alerts to review than normal, and your prompt decisions on them help us file takedowns sooner."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 1436,
+   "cache_read_input_tokens": 0,
+   "input_tokens": 1520,
+   "output_tokens": 311
+  }
+ },
+ "a3_2026-05-29_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.runs_ok",
+    "web.scanned"
+   ],
+   "summary": "Web alerts fell from about 6.9 to 4.0 a day because there were fewer fake sites to find: the public list, which is measured outside our own collectors, dropped from 6.5 to 2.7 a day, and 5 of the 8 accounts show the same drop. Our side looks healthy, with all web runs succeeding, page scans near their usual level, and our alerts at 150% of the public list against a usual 106%.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1500,
+   "output_tokens": 368
+  }
+ },
+ "a3_2026-06-05_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "social",
+   "cites": [
+    "social.parse_errors",
+    "social.alerts",
+    "social.scanned",
+    "social.runs_ok"
+   ],
+   "summary": "Social alerts fell from 22.3 to 8.7 a day because our parser is failing on 40.8% of pages (usually 1.1%), while the collector still runs and scans a normal number of pages; all 8 accounts show the same two unusual lines, so the fault is on our side. Separately, web alerts doubled in step with the public list of fake sites (5.0 to 16.3 a day), which looks like a real rise and not part of this fault.",
+   "ticket": {
+    "title": "Social parse errors at 40.8% on all 8 accounts, alerts down by more than half",
+    "steps": [
+     "Open the Rail booking service account for the morning of 2026-06-05 and select the social channel.",
+     "Compare the last 3 working days with the 20 before: parse errors are 40.8% against a usual 1.1%.",
+     "Check collection over the same days: runs OK are 100% (usual 99%) and pages scanned are 2866 a day (usual 2538), so pages are still being fetched.",
+     "Compare social alerts: 8.7 a day against a usual 22.3.",
+     "Repeat for the other accounts: all 8 of 8 show unusual social parse errors and unusual social alerts.",
+     "Take a sample of social pages that failed to parse and run them through the parser to see which fields fail."
+    ],
+    "expected": "Social parse errors near 1.1% and about 22.3 alerts a day, with around 2538 pages scanned a day.",
+    "seen": "Social parse errors at 40.8% and 8.7 alerts a day, with 2866 pages scanned a day and 100% of runs OK. The same two lines are unusual on all 8 accounts.",
+    "suspected_cause": "Suspected, not confirmed: a social platform changed its page layout or response format and our shared social parser no longer reads part of it. No configuration changes were recorded in the last 5 days, so a configuration change on this account is unlikely; an unrecorded parser release should also be ruled out."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1563,
+   "output_tokens": 684
+  }
+ },
+ "a3_2026-07-10_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "web",
+   "cites": [
+    "web.caught",
+    "web.supply",
+    "web.scanned",
+    "web.alerts"
+   ],
+   "summary": "Web alerts fell from 8.1 to 3.3 a day, but the public list shows about as many fake sites as usual (9.7 a day against 8.7), so we are missing sites rather than having less to find. We are scanning far fewer pages (345 a day against 913.5), and the drop fits a cut in web search terms on 2026-07-08.",
+   "ticket": {
+    "title": "Rail booking service: web scanning down about 62% and most listed fake sites missed since search terms were cut",
+    "steps": [
+     "Open the web channel for the Rail booking service account on the morning of 2026-07-10 and compare the last 3 working days with the 20 before.",
+     "Check pages scanned: 345 a day now, 913.5 usually.",
+     "Check that the collector looks healthy otherwise: 99% of runs succeed and 1.2% of pages have parse errors, both the same as usual.",
+     "Compare web alerts (3.3 a day now, 8.1 usually) with the public list of fake sites (9.7 a day now, 8.7 usually).",
+     "Open the configuration change of 2026-07-08 and compare the search term list before (38 terms) and after (15 terms).",
+     "Run the web collector with the earlier 38 terms and with the current 15, and compare pages scanned and alerts raised."
+    ],
+    "expected": "About 913.5 pages scanned a day and web alerts equal to about 93% of the public list, as in the 20 working days before.",
+    "seen": "345 pages scanned a day and web alerts equal to 34% of the public list, while the list itself is at its usual level. Runs succeed and pages parse normally, so no error is showing.",
+    "suspected_cause": "Suspected, not confirmed: the web search term list was shortened from 38 to 15 on 2026-07-08. That is a cut of about 61%, close to the 62% fall in pages scanned. Only 1 of 8 accounts shows the scanning drop, which points to this account's settings rather than a shared collector fault. Check why the list was shortened before restoring it."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1594,
+   "output_tokens": 703
+  }
+ },
+ "a3_2026-07-17_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.scanned",
+    "web.runs_ok"
+   ],
+   "summary": "Web alerts eased from about 6.8 to 4.7 a day, within the normal range, while the independent public list of fake sites fell further, from 8.2 to 4.3 a day, so there was less to find. Our side looks healthy: 99% of runs succeeded, pages scanned held up (975 a day against 893), and our alerts were 108% of the public list against a usual 83%, so nothing needs fixing.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1495,
+   "output_tokens": 483
+  }
+ },
+ "a3_2026-07-27_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.runs_ok",
+    "web.parse_errors"
+   ],
+   "summary": "Web alerts fell from about 7 to 3 a day because there were fewer fake sites to find: the independent public list also dropped, from 8.3 to 2.3 a day. Our side looks healthy, since we still raise at least as many alerts as the list shows (129% against a usual 84%), all collector runs succeeded and page-reading errors are normal.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1516,
+   "output_tokens": 191
+  }
+ },
+ "a3_2026-08-10_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "ads",
+   "cites": [
+    "ads.parse_errors",
+    "ads.alerts",
+    "ads.scanned",
+    "ads.runs_ok"
+   ],
+   "summary": "Our ads collector is still fetching pages at its usual rate (722 a day against 686.5), but 42.2% of them now fail to parse, up from 1.35%, and ads alerts have halved from 8.1 to 4.0 a day. All 8 accounts show the same two unusual lines today, so this is a fault on our side and not a quiet spell for this customer; the rise in web alerts is separate and matches a real rise on the public list.",
+   "ticket": {
+    "title": "Ads parse errors at 42.2% on all 8 accounts, ads alerts halved",
+    "steps": [
+     "Open the Rail booking service account for the morning of 2026-08-10 and select the ads channel.",
+     "Compare the last 3 working days with the 20 before: ads.parse_errors is 42.2% against a usual 1.35%.",
+     "Check that collection itself looks healthy: ads.runs_ok is 97% (usual 99%) and ads.scanned is 722 pages a day (usual 686.5).",
+     "Check ads.alerts over the same days: 4.0 a day against a usual 8.1.",
+     "Repeat for the other accounts: all 8 show both ads.parse_errors and ads.alerts as unusual today.",
+     "Take a sample of ads pages that failed to parse and run them through the ads parser to see where it fails."
+    ],
+    "expected": "About 1.35% of ads pages fail to parse, and this account gets about 8.1 ads alerts a day from roughly 690 pages scanned a day.",
+    "seen": "42.2% of ads pages fail to parse and ads alerts are down to 4.0 a day, while runs still report 97% success and 722 pages are scanned a day. The same two lines are unusual on all 8 accounts.",
+    "suspected_cause": "Suspected, not confirmed: the layout or format of the ads source pages changed and our shared ads parser can no longer read many of them. No configuration change is recorded for this account in the last 5 days, so a change there is unlikely to be the trigger. A recent release of the parser itself is not covered by this data and should also be checked."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1566,
+   "output_tokens": 731
+  }
+ },
+ "a3_2026-09-08_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "web",
+   "cites": [
+    "web.caught",
+    "web.supply",
+    "web.alerts",
+    "web.scanned",
+    "web.runs_ok"
+   ],
+   "summary": "Web alerts fell from 7.2 to 1.7 a day while the outside public list still shows about as many fake sites as usual (6.7 a day against 7.3), so we are now catching 25% of the list instead of 99%. The collectors are running and scanning normally, so pages are coming in but alerts are not being raised, most likely because the web match threshold was raised on 2026-09-04.",
+   "ticket": {
+    "title": "Rail booking service: web alerts down to 25% of the public list after match threshold change",
+    "steps": [
+     "Open the Rail booking service account, web channel, for the 3 working days up to 2026-09-08 and compare with the 20 working days before.",
+     "Compare web.alerts (1.7 a day, usually 7.2) with web.supply (6.7 a day, usually 7.3): alerts fell but the number of fake sites on the public list did not.",
+     "Check the collectors: web.runs_ok is 100%, web.scanned is 935 pages a day (usually 932.5) and web.parse_errors is 1.6% (usually 1.35%), so collection looks healthy.",
+     "Look at the configuration change of 2026-09-04 on web: match threshold changed from 0.62 to 0.85.",
+     "Re-score the pages scanned since 2026-09-04 at 0.62 and at 0.85, and compare the alerts each one raises with the fake sites on the public list."
+    ],
+    "expected": "Web alerts stay close to the public list, at about 99% of it, which would be roughly 6 to 7 alerts a day at the current supply.",
+    "seen": "Web alerts are 1.7 a day, 25% of the public list, with normal scanning, normal run success and normal parse errors.",
+    "suspected_cause": "Suspected, not confirmed: raising the web match threshold from 0.62 to 0.85 on 2026-09-04 makes the classifier reject real fake sites that score between the two values. The timing and the pattern (normal scanning, fewer alerts) fit this. One other account also shows low web alerts today, but none of the others is confirmed to share the cause, so check whether it had the same change."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1573,
+   "output_tokens": 741
+  }
+ },
+ "a3_2026-09-25_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.dismissed"
+   ],
+   "summary": "Web alerts doubled from 6 to 12 a day because there really were more fake sites: the outside public list also rose, from 6.8 to 13.3 a day. We still catch about the same share (90% against a usual 88%) and the reviewer dismisses about as few alerts as before (6% against 5%), so this is not noise from our side.",
+   "ticket": null,
+   "customer_note": "Over the last three working days we have seen more fake websites using your brand: about 12 alerts a day, compared with the usual 6. An independent public list shows a similar rise, so this is a real increase in activity. Our detection is keeping pace, and takedowns are being confirmed in about the usual time. Six alerts are currently waiting for your reviewer. Reviewing them, and new ones as they arrive, will help takedowns move forward."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1520,
+   "output_tokens": 313
+  }
+ },
+ "a4_2026-05-22_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "customer_update",
+   "channel": "web",
+   "cites": [
+    "web.hours_to_confirm",
+    "web.confirmed",
+    "web.runs_ok",
+    "web.caught"
+   ],
+   "summary": "Web takedowns are being confirmed much more slowly: about 44 hours instead of the usual 14, with 67% of filed takedowns confirmed instead of 95%. Our scans are running normally and web alerts are in line with the public list, so the delay appears to be with the hosts that act on our requests, though the data does not show which ones.",
+   "ticket": null,
+   "customer_note": "Hello, a short update on your web takedowns. Over the last 3 working days, confirmations have taken about 44 hours, compared with the usual 14, and 67% of the takedowns filed have been confirmed, compared with the usual 95%. The delay appears to be on the side of the hosts that act on our requests. Our web scanning is running normally, and takedowns for social and ads are being confirmed at their usual pace. You do not need to do anything about this."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1531,
+   "output_tokens": 326
+  }
+ },
+ "a4_2026-05-29_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.scanned"
+   ],
+   "summary": "Web alerts rose to 8.3 a day from a usual 3.9 because there really were more fake sites: the public list, which is measured outside our own collectors, rose to 9.3 a day from 3.6. Our alerts are 89% of that list, which is not flagged as unusual, and we scanned about the same number of pages as usual, so the rise is not caused by a change in our scanning.",
+   "ticket": null,
+   "customer_note": "We are seeing more fake websites using your brand than usual. Over the last 3 working days we raised about 8 web alerts a day, compared with about 4 normally. A separate public list of fake sites shows a similar rise, so this is a real increase in activity. Your social and ads channels are at their usual levels. There are 3 alerts waiting for your reviewer; looking at those soon would help takedowns move forward."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1517,
+   "output_tokens": 320
+  }
+ },
+ "a4_2026-06-05_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "social",
+   "cites": [
+    "social.parse_errors",
+    "social.alerts",
+    "social.scanned",
+    "social.runs_ok"
+   ],
+   "summary": "Social alerts fell from 28.6 to 10.3 a day because our system can no longer read about half of the social pages it collects: parse errors rose from 1.25% to 47.7%. Pages are still being fetched at close to the normal rate, and all 8 accounts show the same two unusual lines, so this is a shared fault on our side and not a quiet spell for this customer.",
+   "ticket": {
+    "title": "Social parse errors at 47.7% on all 8 accounts, alerts down by about two thirds",
+    "steps": [
+     "Open the social channel for the Consumer tech company account on the morning of 2026-06-05 and compare the last 3 working days with the 20 before.",
+     "Check that collection looks healthy: runs OK at 100% (usual 99%) and 2423 pages scanned a day (usual 2581).",
+     "Check social parse errors: 47.7% now against 1.25% usual.",
+     "Check social alerts: 10.3 a day now against 28.6 usual.",
+     "Repeat for the other accounts: all 8 of 8 show the same unusual parse error and alert lines.",
+     "Take a sample of social pages that failed to parse and compare their layout with pages that parsed correctly before the rise."
+    ],
+    "expected": "Social parse errors near 1.25% and about 28.6 alerts a day, given that page collection is close to normal.",
+    "seen": "Social parse errors at 47.7% and 10.3 alerts a day, while runs still report 100% OK. Web and ads parse errors are normal on this account.",
+    "suspected_cause": "Suspected, not confirmed: a social platform changed its page layout or response format and our shared social parser no longer reads part of the pages. No configuration changes were recorded in the last 5 days, so a change of ours is less likely, but an unrecorded parser release should be ruled out."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1527,
+   "output_tokens": 641
+  }
+ },
+ "a4_2026-06-12_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "web",
+   "cites": [
+    "web.caught",
+    "web.supply",
+    "web.alerts",
+    "web.scanned",
+    "web.runs_ok",
+    "web.parse_errors"
+   ],
+   "summary": "Web alerts fell from 4.2 to 1.3 a day while the public list still shows about as many fake sites as usual (4.3 a day against 4.0), so we are missing sites rather than having fewer to find. Our collectors are scanning normally, and the drop fits a web match threshold that was raised from 0.62 to 0.85 on 2026-06-10.",
+   "ticket": {
+    "title": "Web alerts down to 31% of the public list after match threshold raised to 0.85 (Consumer tech company)",
+    "steps": [
+     "Open the Consumer tech company account, web channel, for the 3 working days up to 2026-06-12 and compare with the 20 working days before.",
+     "Compare web alerts (1.3 a day, usually 4.2) with fake sites on the public list (4.3 a day, usually 4.0).",
+     "Check that collection is healthy: 957 pages scanned a day (usually 884), 99% of runs ok (usually 99%), 1.0% parse errors (usually 1.2%).",
+     "Look at the configuration change of 2026-06-10: web match threshold changed from 0.62 to 0.85.",
+     "Re-score the web pages scanned since 2026-06-10 at both 0.62 and 0.85, and list the pages that raise an alert only at 0.62.",
+     "Check those pages against the public list to see whether they are the missed fake sites."
+    ],
+    "expected": "With 4.3 fake sites a day on the public list, web alerts should stay near their usual level of about 4.2 a day, or about 105% of the list.",
+    "seen": "Web alerts are 1.3 a day, 31% of the public list. Pages scanned, runs and parse errors are all close to usual, and only 1 of 8 accounts shows this drop.",
+    "suspected_cause": "Suspected, not confirmed: raising the web match threshold from 0.62 to 0.85 on 2026-06-10 makes the classifier reject real fake sites that it used to flag. The timing, the healthy collectors and the drop being limited to this account all fit, but re-scoring the pages is needed to prove it."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1553,
+   "output_tokens": 742
+  }
+ },
+ "a4_2026-06-19_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.dismissed"
+   ],
+   "summary": "Web alerts rose to 7.3 a day from a usual 3.9 because there were more fake sites to find: the independent public list doubled to 9.0 a day from 4.5. We are still catching a near-usual share of that list (81% against 87%), and dismissals are flat at 5%, so the extra alerts look genuine.",
+   "ticket": null,
+   "customer_note": "Over the last three working days we have seen more fake websites using your brand: about 7 web alerts a day, compared with a usual 4. A public list kept by a national response team shows a similar rise, so this looks like a real increase in activity. Every web takedown filed in this period has been confirmed, typically in about 15 hours. Your team is keeping up well with reviews. Continuing to review new web alerts promptly will help takedowns move quickly."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1517,
+   "output_tokens": 311
+  }
+ },
+ "a4_2026-07-27_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "web",
+   "cites": [
+    "web.scanned",
+    "web.caught",
+    "web.supply"
+   ],
+   "summary": "Our web collector is scanning about half its usual pages (432 a day against 906.5), and our web alerts fell from 121% to 57% of the public list of fake sites. That list did not shrink (4.7 a day against 3.3), so we are probably missing fake sites, and the likely cause is the web search term list being cut from 38 to 15 on 2026-07-23.",
+   "ticket": {
+    "title": "Web scanning halved for Consumer tech company, suspected cause is shortened search term list",
+    "steps": [
+     "Open the web channel for the Consumer tech company account on the morning of 2026-07-27.",
+     "Compare pages scanned a day over the last 3 working days with the 20 before: 432 against 906.5.",
+     "Check that runs are finishing and pages are being read: runs OK 100%, parse errors 1.8% against a usual 1.0%, neither unusual.",
+     "Compare web alerts with the public list: alerts are 2.7 a day against 4.0, while the list shows 4.7 fake sites a day against 3.3.",
+     "Review the 2026-07-23 web configuration change that shortened the search terms from 38 to 15.",
+     "Run the web collector with the earlier 38 terms and with the current 15, and compare pages scanned and fake sites found."
+    ],
+    "expected": "About 906.5 web pages scanned a day, and web alerts at about 121% of the public list, as in the previous 20 working days.",
+    "seen": "432 web pages scanned a day and web alerts at 57% of the public list, with no drop in the number of fake sites on that list. Only 1 of 8 accounts shows this, so it looks specific to this account.",
+    "suspected_cause": "Suspected, not confirmed: the 2026-07-23 edit that cut the web search terms from 38 to 15 removed terms that were finding relevant pages. The timing, the affected channel and the drop in pages scanned while runs still succeed all fit. Check why the list was shortened before restoring it."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1574,
+   "output_tokens": 678
+  }
+ },
+ "a4_2026-08-03_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.dismissed"
+   ],
+   "summary": "Web alerts rose to 8.0 a day from a usual 4.2 because there were more fake sites to find: the independent public list rose to 7.7 a day from 3.8. Our alerts kept pace with that list (104% of it, usually 111%) and dismissals stayed low at 8%, so this is a real increase and not noise from our side.",
+   "ticket": null,
+   "customer_note": "Over the last three working days we have seen more fake websites imitating your brand: about 8 alerts a day, compared with a usual 4. A public list kept by a national response team shows a similar rise, so the increase is real. Our detection is keeping pace, and takedowns are being confirmed at their usual speed. You may see more web alerts than normal waiting for review. Approving or dismissing them promptly helps takedowns get filed sooner."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1521,
+   "output_tokens": 315
+  }
+ },
+ "a4_2026-08-10_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "ads",
+   "cites": [
+    "ads.parse_errors",
+    "ads.alerts",
+    "ads.runs_ok",
+    "ads.scanned"
+   ],
+   "summary": "Ads alerts fell from 10.7 to 3.7 a day because half of the ad pages we collect can no longer be read (parse errors rose from 1.4% to 50%), and all 8 accounts show the same two changes today. Web alerts also rose, but the public list of fake sites rose in step, so web is working and the fault is on our side in ads.",
+   "ticket": {
+    "title": "Ads parse errors at 50% on all 8 accounts, ads alerts down by about two thirds",
+    "steps": [
+     "Open the ads channel for the Consumer tech company account on the morning of 2026-08-10 and compare the last 3 working days with the 20 before.",
+     "Check ads.parse_errors: 50.0% now against 1.4% usually.",
+     "Check ads.alerts: 3.7 a day now against 10.7 usually.",
+     "Check that collection itself looks healthy: ads.runs_ok is 99% (usual 99%) and ads.scanned is 617 pages a day (usual 698), neither marked unusual.",
+     "Repeat for the other accounts: all 8 of 8 show the same unusual ads.parse_errors and ads.alerts lines.",
+     "Take a sample of ad pages that failed to parse and compare them with pages that parsed correctly before the rise."
+    ],
+    "expected": "Ads parse errors near 1.4% and about 10.7 ads alerts a day, with around 698 pages scanned a day.",
+    "seen": "Ads parse errors at 50.0% and 3.7 ads alerts a day, while runs still succeed (99%) and 617 pages a day are still scanned. The run success figure does not reveal the fault.",
+    "suspected_cause": "Suspected, not confirmed: the layout or format of the ad pages changed at the source and our shared ads parser can no longer read about half of them. No configuration changes are recorded in the last 5 days, and all 8 accounts are affected, which points to a shared component rather than this account's setup."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1568,
+   "output_tokens": 693
+  }
+ },
+ "a4_2026-08-18_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.dismissed"
+   ],
+   "summary": "Web alerts roughly doubled, from 5.5 to 11.3 a day, because there really are more fake sites: the public list, measured outside our own collectors, rose from 5.5 to 12.3 a day. We are still catching most of them (92% of the list) and the reviewer is dismissing only 9% of alerts, so this is not a flood of false alarms.",
+   "ticket": null,
+   "customer_note": "Over the last three working days we have seen more fake websites using your brand: about 11 alerts a day, compared with a usual 5 or 6. A public list kept by a national response team shows a similar rise, so this is a real increase in activity. Takedowns are being confirmed at about the usual speed. Seven alerts are currently waiting for your reviewer, and approving or dismissing them will let us act on the genuine ones."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1517,
+   "output_tokens": 316
+  }
+ },
+ "a4_2026-08-25_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught"
+   ],
+   "summary": "Web alerts rose to 18.7 a day from a usual 8.2 because there really are more fake sites: the outside public list rose to 19.7 a day from 8.8. We are still catching the usual share of that list (95% against 94%), so our detection is keeping up.",
+   "ticket": null,
+   "customer_note": "We are seeing more fake websites using your brand than usual. Over the last three working days we raised about 19 web alerts a day, compared with about 8 normally. An independent public list of fake sites shows a similar rise, so this is a real increase in activity. Our detection is keeping pace, and social and ads alerts are at their usual levels. You may see more web alerts to review than usual; approving genuine ones promptly helps us move ahead with takedowns."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1521,
+   "output_tokens": 288
+  }
+ },
+ "a4_2026-09-15_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.caught",
+    "web.alerts",
+    "web.scanned",
+    "web.runs_ok",
+    "web.parse_errors"
+   ],
+   "summary": "Web alerts fell from about 14.1 to 4.3 a day because there were fewer fake sites to find: the independent public list fell from 15.6 to 4.3 a day over the same period. Our alerts equal 100% of that list's count (usually 90%), and page scans, collector runs and parse errors are all at their usual levels, so nothing points to a fault on our side.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1521,
+   "output_tokens": 203
+  }
+ },
+ "a4_2026-09-25_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.scanned",
+    "web.runs_ok"
+   ],
+   "summary": "Web alerts fell from about 11.6 to 3.7 a day because there were fewer fake sites to find: the independent public list fell from 12.5 to 2.0 a day for this brand. Our collectors are scanning as many pages as usual with 99% of runs succeeding, our alerts are not lagging the list, and 5 of the 8 accounts show the same drop in both lines.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1517,
+   "output_tokens": 199
+  }
+ },
+ "a5_2026-05-15_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "web",
+   "cites": [
+    "web.runs_ok",
+    "web.scanned"
+   ],
+   "summary": "Our web collector for Airline has stopped: no runs succeeded and no pages were scanned over the last 3 working days, against a usual 99% and about 897 pages a day. Web alerts are at zero, but that cannot be read as a quiet spell because we were not looking; only this account of the 8 is affected.",
+   "ticket": {
+    "title": "Airline: web collector has no successful runs and scans 0 pages",
+    "steps": [
+     "Open the web collector run history for the Airline account for the 3 working days up to the morning of 2026-05-15.",
+     "Check the share of successful runs (web.runs_ok) and compare it with the 20 working days before.",
+     "Check pages scanned a day (web.scanned) over the same two periods.",
+     "Compare with Airline's social and ads collectors, and with the web collectors of the other 7 accounts, which do not show this problem.",
+     "Open the logs of the failed or missing web runs to find the first error, or to see whether the runs started at all."
+    ],
+    "expected": "About 99% of web runs succeed and about 897 pages are scanned a day.",
+    "seen": "0% of web runs succeed and 0 pages are scanned a day. Web alerts are 0 a day against a usual 2. Social runs are at 99% and ads runs at 100%, and both are still scanning pages at near their usual level.",
+    "suspected_cause": "Not confirmed. We suspect something specific to this account's web collector, such as its schedule, credentials or access, because only 1 of 8 accounts is affected and Airline's other channels work. No configuration changes were recorded in the last 5 days, so there is no recent change to point to."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1517,
+   "output_tokens": 564
+  }
+ },
+ "a5_2026-06-05_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "social",
+   "cites": [
+    "social.parse_errors",
+    "social.alerts",
+    "social.scanned",
+    "social.runs_ok"
+   ],
+   "summary": "Social alerts fell from about 31 to 8.3 a day because our collector can no longer read almost half of the pages it fetches: parse errors rose from 1.5% to 45.8%. Runs and page counts look healthy, and all 8 accounts show the same two unusual lines, so this is a shared fault on our side and not a quiet spell for this brand.",
+   "ticket": {
+    "title": "Social parse errors at 45.8% on all 8 accounts, alerts down by about three quarters",
+    "steps": [
+     "Open the Airline account, social channel, for the last 3 working days up to 2026-06-05 and compare with the 20 working days before.",
+     "Check collection: runs OK is 100% (usual 99%) and pages scanned is 2779 a day (usual 2491.5), so pages are still being fetched.",
+     "Check parse errors: 45.8% now against 1.5% usually.",
+     "Check alerts: 8.3 a day now against 31.0 usually.",
+     "Repeat on the other 7 accounts: all 8 show the same unusual parse error and alert lines.",
+     "Take a sample of social pages that failed to parse and compare their structure with what the parser expects."
+    ],
+    "expected": "Social parse errors near 1.5% and about 31 alerts a day, with around 2500 pages scanned a day.",
+    "seen": "Social parse errors at 45.8% and 8.3 alerts a day, although 2779 pages a day were scanned and 100% of runs succeeded. Web and ads parse errors are at normal levels.",
+    "suspected_cause": "Suspected, not confirmed: a social platform changed its page layout or response format, so the shared social parser fails on many pages and the classifier never gets usable content. No configuration changes were recorded for this account in the last 5 days, so a change made there is unlikely; a shared parser release should still be ruled out."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1520,
+   "output_tokens": 652
+  }
+ },
+ "a5_2026-07-27_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.scanned",
+    "web.dismissed"
+   ],
+   "summary": "Web alerts rose to 16 a day from about 4 because there really are more fake sites: the independent public list shows 17 a day for this brand against a usual 3, and 4 of the 8 accounts show the same rise. We scanned a normal number of pages and dismissals are steady, so this is not noise from our side; ads alerts also rose, to 31 a day from about 12, but no outside measure exists to confirm that.",
+   "ticket": null,
+   "customer_note": "Over the last three working days we have seen more fake websites using your brand: about 16 alerts a day, compared with a usual 4. An independent public list shows a similar rise. Alerts on ads are also up, to about 31 a day from 12. Takedowns are being confirmed at their normal rate and speed. Seven alerts are currently waiting for your reviewer; approving or dismissing them lets us act on the genuine ones."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1540,
+   "output_tokens": 529
+  }
+ },
+ "a5_2026-08-03_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "web",
+   "cites": [
+    "web.runs_ok",
+    "web.scanned",
+    "web.caught",
+    "web.supply",
+    "web.alerts"
+   ],
+   "summary": "Our web collector for Airline has stopped working: no runs succeeded and no pages were scanned over the last 3 working days, so web alerts fell from about 6 a day to 0. The public list still shows about 8 fake sites a day for this brand (usually 6), so there was plenty to find and we missed it.",
+   "ticket": {
+    "title": "Airline web collector: 0% of runs succeeding, 0 pages scanned, no web alerts",
+    "steps": [
+     "Open the Airline account, web channel, for the last 3 working days up to the morning of 2026-08-03.",
+     "Check collector runs: 0% succeeded, against a usual 99%.",
+     "Check pages scanned: 0 a day, against a usual 930.5.",
+     "Compare web alerts with the public list: 0 alerts a day while the list shows 8 fake sites a day, so our share caught is 0% against a usual 101%.",
+     "Compare with Airline social and ads: both show 100% of runs succeeding and normal page counts, so the failure is limited to web.",
+     "Compare with the other accounts: only 1 of 8 accounts shows the unusual web runs and pages scanned lines, so this does not look like a platform-wide outage."
+    ],
+    "expected": "About 99% of web runs succeed, about 930 pages are scanned a day, and web alerts roughly keep pace with the public list (about 6 a day usually, with 8 a day now on the list).",
+    "seen": "0% of web runs succeed, 0 pages are scanned a day and 0 web alerts are raised, while the public list shows 8 fake sites a day.",
+    "suspected_cause": "Suspected: the web collector job for this account is failing or not starting, before any page is fetched. The reason is not known. No configuration changes were recorded in the last 5 days, so start with the job's run logs, scheduling and access credentials."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1558,
+   "output_tokens": 651
+  }
+ },
+ "a5_2026-08-10_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "ads",
+   "cites": [
+    "ads.parse_errors",
+    "ads.alerts",
+    "ads.scanned",
+    "ads.runs_ok"
+   ],
+   "summary": "Ads alerts fell to 4.7 a day from a usual 14.3 because our system is failing to read 43.1% of the ad pages it collects, up from 1.4%. Collection itself looks healthy (runs and page counts are normal), and all 8 accounts show the same two unusual lines, so this is a fault on our side and not a quiet spell for this customer.",
+   "ticket": {
+    "title": "Ads parser failing on 43.1% of pages across all 8 accounts, ads alerts down by about two thirds",
+    "steps": [
+     "Open the Airline account, ads channel, for the 3 working days before 2026-08-10 and compare them with the 20 working days before that.",
+     "Check collection: runs OK is 100% (usual 99%) and pages scanned is 704 a day (usual 717.5), so pages are still being fetched.",
+     "Check parse errors: 43.1% now against a usual 1.4%.",
+     "Check ads alerts: 4.7 a day now against a usual 14.3.",
+     "Repeat for the other accounts: all 8 of 8 show the same unusual parse error and alert lines.",
+     "Pull a sample of ads pages that failed to parse and compare their structure with pages that parsed correctly before the rise."
+    ],
+    "expected": "Ads parse errors near 1.4% and about 14.3 ads alerts a day, given that a normal number of pages is being scanned.",
+    "seen": "Ads parse errors at 43.1% and 4.7 ads alerts a day, with runs and pages scanned at normal levels. The same lines are unusual on all 8 accounts.",
+    "suspected_cause": "Suspected, not confirmed: the ad platform changed its page layout or response format and our shared ads parser no longer reads many of the pages. No configuration changes were recorded in the last 5 days, so a settings change on this account is unlikely. An unrecorded change to the parser itself should also be ruled out."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1547,
+   "output_tokens": 679
+  }
+ },
+ "a5_2026-08-25_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.dismissed"
+   ],
+   "summary": "Web alerts rose from about 8 to 14 a day because there really are more fake sites: the public list, which is measured outside our collectors, doubled from 9.7 to 19.3 a day for this brand. We are still catching a share close to usual (74% against 84%, not flagged as unusual) and dismissals remain low at 7%, so the extra alerts are not noise.",
+   "ticket": null,
+   "customer_note": "Hello, we are seeing more fake websites using your brand than usual. Over the last three working days, a public list kept by a national response team showed about 19 a day, up from about 10. Our own web alerts rose too, from about 8 to 14 a day, so your reviewer may see more to approve or dismiss. Takedowns are being confirmed at the usual rate, and social and ads show no unusual change. Prompt reviews will help keep takedowns moving."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1526,
+   "output_tokens": 330
+  }
+ },
+ "a5_2026-09-01_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "social",
+   "cites": [
+    "social.alerts",
+    "social.scanned",
+    "social.runs_ok",
+    "social.parse_errors"
+   ],
+   "summary": "Social alerts fell to 12 a day from about 32, most likely because there was less to find: we scanned slightly more pages than usual (2,728 against 2,468.5 a day), runs and parse errors were normal, and no other account shows the same drop. A retired product name was removed from the search terms on 28 August, but losing a term that mattered should have cut the pages scanned, and it did not; social has no outside count, so this is a strong inference rather than proof.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1553,
+   "output_tokens": 722
+  }
+ },
+ "a5_2026-09-08_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.scanned",
+    "web.runs_ok",
+    "web.parse_errors"
+   ],
+   "summary": "Web alerts fell from about 11.9 to 2.7 a day because there were fewer fake sites to find: the public list, which is measured outside our collectors, fell from 13.2 to 1.7 a day. Our web collectors look healthy, with 932 pages scanned a day, 100% of runs succeeding and few parse errors, and we still raised more alerts than the list shows (160%), so nothing suggests we are missing sites.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1517,
+   "output_tokens": 223
+  }
+ },
+ "a5_2026-09-15_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.runs_ok",
+    "web.parse_errors",
+    "web.scanned"
+   ],
+   "summary": "Web alerts fell from about 11.9 to 1.7 a day because there were fewer fake sites to find: the public list, which is measured outside our own collectors, fell from 13.6 to 1.0 a day for this brand. Our side looks healthy, with web runs at 99%, parse errors and pages scanned within their usual range, and our alerts still at or above the number on the public list.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1563,
+   "output_tokens": 206
+  }
+ },
+ "a5_2026-09-25_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.alerts",
+    "web.supply",
+    "web.caught",
+    "web.dismissed"
+   ],
+   "summary": "Web alerts rose to 14.3 a day from a usual 8.4 because there were more fake sites to find: the independent public list also rose, to 16.0 a day from 9.7. We caught a steady share of that list (90% against a usual 87%) and dismissals stayed at 5%, so this is not a fault or a wave of false alarms.",
+   "ticket": null,
+   "customer_note": "Over the last three working days we have seen more fake websites using your brand: about 14 alerts a day, compared with a usual 8. An independent public list of fake sites shows a similar rise, so this looks like a real increase in activity. Takedowns are being confirmed at the usual rate and speed. Seven alerts across your channels are currently waiting for your reviewer, and reviewing them will help keep takedowns moving."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1499,
+   "output_tokens": 309
+  }
+ },
+ "a6_2026-05-15_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "normal",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.runs_ok",
+    "web.scanned",
+    "customer.waiting"
+   ],
+   "summary": "The public list shows more fake sites of this brand than usual (7.3 a day against 3.2), but our web alerts rose only from 4.2 to 6.7 a day, which is still within their usual range. Our alerts equal 91% of the list, which is not flagged as unusual, web collection is healthy and only 1 alert is waiting on the customer's reviewer, so nothing needs a person today.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1494,
+   "output_tokens": 596
+  }
+ },
+ "a6_2026-05-29_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "social",
+   "cites": [
+    "social.scanned",
+    "social.alerts",
+    "social.runs_ok",
+    "social.parse_errors"
+   ],
+   "summary": "Social alerts fell from about 40 to 12 a day because our collector is looking at less than half its usual pages (1,115 a day against 2,428.5), while its runs still succeed. The drop fits the social search list being cut from 38 terms to 15 on 2026-05-27, and no other account shows it, so this looks like lost coverage on our side rather than fewer fakes.",
+   "ticket": {
+    "title": "Social collector for Online retailer scans less than half its usual pages since search terms were cut from 38 to 15",
+    "steps": [
+     "Open the Online retailer account and select the social channel.",
+     "Compare pages scanned a day over the last 3 working days with the 20 before: 1,115 against 2,428.5.",
+     "Compare social alerts a day over the same periods: 11.7 against 40.2.",
+     "Check collector health: runs OK is 100% and parse errors are 0.9%, so the runs are not failing.",
+     "Review the 2026-05-27 configuration change that shortened the social search terms from 38 to 15, and compare the old and new lists.",
+     "Restore the removed terms in a test run and check whether pages scanned and alerts return to their usual levels."
+    ],
+    "expected": "About 2,428.5 social pages scanned and about 40.2 alerts a day, in line with the previous 20 working days.",
+    "seen": "1,115 pages scanned and 11.7 alerts a day, with 100% of runs OK and 0.9% parse errors. Only 1 of 8 accounts shows this drop.",
+    "suspected_cause": "Suspected, not confirmed: the 2026-05-27 edit that shortened the social search terms from 38 to 15 removed terms that were bringing in most of the relevant pages. The size and timing of the drop fit this. It is not known from the data whether the edit was intended."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1578,
+   "output_tokens": 637
+  }
+ },
+ "a6_2026-06-05_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "social",
+   "cites": [
+    "social.parse_errors",
+    "social.alerts",
+    "social.scanned",
+    "social.runs_ok"
+   ],
+   "summary": "Social alerts fell from about 36 to 15 a day because our collector can no longer read about 45% of the social pages it fetches, up from about 1.5%. Runs and page counts are normal and all 8 accounts show the same two unusual lines, so this is a fault on our side and not a quieter period for this customer.",
+   "ticket": {
+    "title": "Social collector: parse errors at 45% and alerts down by more than half, all 8 accounts affected",
+    "steps": [
+     "Open the social channel for the Online retailer account on the morning of 2026-06-05 and compare the last 3 working days with the 20 before.",
+     "Check social.runs_ok (99%, usual 99%) and social.scanned (2317 pages a day, usual 2365.5): pages are still being fetched as normal.",
+     "Check social.parse_errors: 45.1%, usual 1.55%.",
+     "Check social.alerts: 14.7 a day, usual 36.2.",
+     "Repeat for the other accounts: all 8 show both social.parse_errors and social.alerts as unusual today.",
+     "Take a sample of social pages that failed to parse and compare their structure with what the parser expects."
+    ],
+    "expected": "Parse errors near 1.55% and about 36 social alerts a day, given that page volume is normal.",
+    "seen": "Parse errors at 45.1% and 14.7 social alerts a day, while runs succeed and page volume is normal. Web and ads parse errors are normal.",
+    "suspected_cause": "Suspected, not confirmed: a social platform changed its page layout or response format, so the shared social parser fails on many pages. No configuration changes are recorded for this account in the last 5 days. An unrecorded change to the shared parser on our side is also possible."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1525,
+   "output_tokens": 613
+  }
+ },
+ "a6_2026-06-19_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "customer_question",
+   "channel": "web",
+   "cites": [
+    "web.dismissed",
+    "web.alerts",
+    "web.supply"
+   ],
+   "summary": "Web alerts rose to 16.7 a day from a usual 4.7, but the customer's reviewer is dismissing 66% of them instead of the usual 5%, and the public list of fake sites rose only from 4.0 to 6.7 a day, within its normal range. Most of the extra alerts seem to be sites the customer does not consider fake, possibly their own or a partner's, and only they can confirm that; no other account shows the same jump in dismissals.",
+   "ticket": null,
+   "customer_note": "Hello, over the last three working days we raised more web alerts for your brand than usual, about 17 a day compared with about 5. Your reviewer dismissed around two thirds of them. Do the dismissed sites belong to you, or to a partner or reseller allowed to use your brand? For example, is there a new campaign, shop or regional site? If so, please send us the list of genuine addresses so we can tell them apart from fakes. If not, please tell us why they were dismissed."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1520,
+   "output_tokens": 636
+  }
+ },
+ "a6_2026-07-03_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.runs_ok",
+    "web.parse_errors"
+   ],
+   "summary": "Web alerts fell from 6.2 to 2.7 a day because there were fewer fake sites to find: the independent public list also dropped, from 4.3 to 1.3 a day. We are still catching at least our usual share of that list (200% against 144%), and our web collectors are running normally with no unusual parse errors.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1515,
+   "output_tokens": 179
+  }
+ },
+ "a6_2026-07-17_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "web",
+   "cites": [
+    "web.caught",
+    "web.supply",
+    "web.alerts"
+   ],
+   "summary": "Fake sites of this brand on the public list rose about fourfold, from 2.6 to 10.3 a day, but our web alerts only went from 4.8 to 8.0 a day, which is within their normal range. Our alerts fell from 183% to 77% of the list, and no other account shows that drop, so we are probably missing fake sites on this account.",
+   "ticket": {
+    "title": "Web alerts not keeping up with a rise in fake sites for Online retailer",
+    "steps": [
+     "Open the Online retailer account, web channel, for the 3 working days up to 2026-07-17 and the 20 working days before.",
+     "Compare web.supply (fake sites on the public list): 10.3 a day now, 2.6 usually.",
+     "Compare web.alerts: 8.0 a day now, 4.8 usually.",
+     "Compare web.caught (our alerts as a share of the list): 77% now, 183% usually.",
+     "Take the listed fake sites for this brand from the last 3 working days and check for each one whether we scanned it, how the classifier scored it and whether an alert was raised.",
+     "Compare with the other accounts where web.supply is also unusual: 3 of 8 accounts show that rise, but only this one shows the drop in web.caught."
+    ],
+    "expected": "Web alerts rise roughly in line with the public list. At the usual 183%, 10.3 listed sites a day would mean about 19 alerts a day.",
+    "seen": "8.0 alerts a day, or 77% of the list. Collectors look healthy: 97% of runs succeeded, 1009 pages a day were scanned (usually 902) and parse errors were 1.5%.",
+    "suspected_cause": "Not confirmed. Runs, page volume and parsing look normal, so we suspect that either the collectors are not reaching the new fake sites or the classifier is scanning them without raising alerts. There were no configuration changes in the last 5 days to explain it. A delay between a site being listed and our alert should also be ruled out."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1518,
+   "output_tokens": 1246
+  }
+ },
+ "a6_2026-08-03_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.dismissed"
+   ],
+   "summary": "Web alerts rose to 7.7 a day from a usual 3.4 because there are more fake sites of this brand: the independent public list rose too, to 7.3 a day from 3.0. Our alerts as a share of that list held steady (105% against a usual 110%) and few were dismissed (4%), so the three search terms added on 30 July do not explain the rise.",
+   "ticket": null,
+   "customer_note": "Over the last three working days we have seen more fake websites using your brand: about 8 alerts a day, compared with the usual 3 or so. An independent public list of fake sites shows a similar rise, so this is a real increase in activity. Takedowns are being confirmed at the usual rate, in about 15 hours. You may see more web alerts than usual waiting for your review; approving or dismissing them promptly helps keep takedowns moving."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1565,
+   "output_tokens": 322
+  }
+ },
+ "a6_2026-08-10_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "ads",
+   "cites": [
+    "ads.parse_errors",
+    "ads.alerts",
+    "ads.runs_ok",
+    "ads.scanned"
+   ],
+   "summary": "Ads alerts fell from about 14 to 5 a day because our ads parser is failing on 45.6% of pages, up from 1.4%, while the collector still runs and scans about as many pages as usual. All 8 accounts show the same two unusual lines today, so the fault is on our side and not specific to this customer.",
+   "ticket": {
+    "title": "Ads parse errors at 45.6% (usual 1.4%) and ads alerts down by about two thirds, all 8 accounts affected",
+    "steps": [
+     "Open the Online retailer account for the morning of 2026-08-10 and compare the last 3 working days with the 20 before.",
+     "Check ads.runs_ok (97%, usual 99%) and ads.scanned (653 pages a day, usual 697): the collector is running and fetching close to its normal volume.",
+     "Check ads.parse_errors: 45.6%, usual 1.4%.",
+     "Check ads.alerts: 5.0 a day, usual 14.2.",
+     "Repeat for the other accounts: all 8 show ads.parse_errors and ads.alerts as unusual today.",
+     "Take a sample of ads pages that failed to parse and compare them with pages that parsed before the rise."
+    ],
+    "expected": "Ads parse errors near 1.4% and about 14 ads alerts a day from roughly 700 pages scanned a day.",
+    "seen": "Ads parse errors at 45.6% and 5.0 ads alerts a day from 653 pages scanned a day, with the same two lines unusual on all 8 accounts. Social parse errors (1.4%) and web parse errors (1.3%) are normal.",
+    "suspected_cause": "Suspected, not confirmed: the ads source changed its page layout or format and our parser no longer reads many of the pages. No configuration change was recorded for this account in the last 5 days, so a change on our side is less likely but an unrecorded one should be ruled out."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1567,
+   "output_tokens": 679
+  }
+ },
+ "a6_2026-08-18_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "customer_risk",
+   "channel": "account",
+   "cites": [
+    "customer.logins_5d",
+    "customer.waiting"
+   ],
+   "summary": "The customer has stopped using the product: nobody has logged in for 5 working days (usually about 15 logins), and 57 alerts are waiting on their reviewer instead of the usual 4. Collection, alerts and takedown confirmations are in their usual range on web, social and ads, and no other account shows this, so it does not look like a fault on our side.",
+   "ticket": null,
+   "customer_note": "Hi, a heads-up on the Online retailer account. Nobody there has logged in over the last 5 working days, when we would usually see about 15 logins. Alerts waiting on their reviewer have built up to 57, against a usual 4. Our monitoring is running normally and still finding new items. We don't know why they have gone quiet. Could you check in with them, ask whether their reviewer is available or has changed, and see if they need help working through the waiting alerts?"
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1526,
+   "output_tokens": 319
+  }
+ },
+ "a6_2026-08-25_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.scanned",
+    "web.runs_ok"
+   ],
+   "summary": "Web alerts slipped from about 4.3 to 2.7 a day because there was less to find: the independent public list of fake sites fell from 4.5 to 1.3 a day for this brand, and 5 of the 8 accounts show the same unusual drop. Our web collectors look healthy (99% of runs fine, 927 pages scanned a day against a usual 978) and we raised more alerts than the list had sites, so nothing suggests we are missing things.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1498,
+   "output_tokens": 443
+  }
+ },
+ "a6_2026-09-01_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught"
+   ],
+   "summary": "Web alerts rose to 10.7 a day from a usual 5.7 because there really are more fake sites of this brand: the public list, measured outside our collectors, rose to 10.7 a day from 5.5. Our alerts still match that list (100% against a usual 104%), so we are keeping up and nothing on our side looks broken.",
+   "ticket": null,
+   "customer_note": "Over the last 3 working days we have seen more fake websites using your brand: about 11 a day, compared with a usual 6 or so. An independent public list of fake sites shows the same rise, so this is a real increase in activity. Our web alerts are keeping pace with that list, and takedowns are being confirmed at about the usual rate. There are 7 alerts across your account waiting for your reviewer; looking at those soon would help takedowns move forward."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1519,
+   "output_tokens": 309
+  }
+ },
+ "a7_2026-05-08_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.scanned",
+    "web.runs_ok"
+   ],
+   "summary": "Web alerts fell from about 4.9 to 1.0 a day because there were fewer fake sites to find: the public list, which is measured outside our collectors, fell from 4.0 to 0.3 a day for this brand. Our web collectors are running and scanning pages as usual, and we are still raising more alerts than the public list shows, so nothing points to a fault on our side.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1517,
+   "output_tokens": 195
+  }
+ },
+ "a7_2026-05-15_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.scanned",
+    "web.runs_ok",
+    "web.parse_errors"
+   ],
+   "summary": "Web alerts fell from about 4.1 to 0.7 a day because there was less to find: the public list, which is measured outside our own collectors, dropped from 3.2 fake sites a day to none. Our web collectors look healthy, with 952 pages scanned a day against a usual 898, all runs succeeding and parse errors at their normal level.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1524,
+   "output_tokens": 189
+  }
+ },
+ "a7_2026-06-05_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "social",
+   "cites": [
+    "social.parse_errors",
+    "social.alerts",
+    "social.scanned",
+    "social.runs_ok"
+   ],
+   "summary": "Social alerts fell from about 42.5 to 18 a day because our collector can no longer read about half the pages it fetches: parse errors rose from 1.25% to 53.4%. Page volume and run success are normal, and all 8 accounts show the same two unusual lines, so this is a shared fault on our side and not a quiet spell for this customer.",
+   "ticket": {
+    "title": "Social collector: parse errors at 53.4% and alerts down by more than half, all 8 accounts affected",
+    "steps": [
+     "Open the social channel for the Card network account on the morning of 2026-06-05 and compare the last 3 working days with the 20 before.",
+     "Check social.runs_ok (100%, usual 99%) and social.scanned (2672 pages a day, usual 2629.5) to confirm that pages are still being fetched at the normal rate.",
+     "Check social.parse_errors: 53.4%, usual 1.25%.",
+     "Check social.alerts: 18 a day, usual 42.5.",
+     "Repeat for the other accounts: all 8 of 8 show the same unusual parse error and alert lines.",
+     "Take a sample of social pages that failed to parse and compare them with pages that parsed correctly."
+    ],
+    "expected": "About 1.25% parse errors on roughly 2630 social pages a day, giving around 42.5 alerts a day.",
+    "seen": "53.4% parse errors on 2672 social pages a day, with alerts down to 18 a day. Runs still report 100% success, so the run status does not show the fault.",
+    "suspected_cause": "Suspected, not confirmed: a social platform changed its page layout or response format and our shared parser no longer reads it. No configuration changes were recorded for this account in the last 5 days, and all 8 accounts are affected, which points to something shared. An unrecorded parser release on our side should also be ruled out."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1519,
+   "output_tokens": 653
+  }
+ },
+ "a7_2026-06-12_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.alerts",
+    "web.supply",
+    "web.caught",
+    "web.scanned",
+    "web.dismissed"
+   ],
+   "summary": "Web alerts rose to 6.0 a day from a usual 1.8, and the outside public list of fake sites rose in step, to 3.3 a day from 1.0. Our share of that list held at 180%, pages scanned barely changed and the reviewer is dismissing about as few alerts as usual, so there really are more fake sites to find.",
+   "ticket": null,
+   "customer_note": "Over the last three working days we have seen more fake websites using your brand: about 6 web alerts a day, compared with a usual 1.8. A public list kept by a national response team shows a similar rise, so this looks like a real increase in activity. Takedowns on web are being confirmed at their usual pace. Five alerts across your account are currently waiting for your reviewer, and looking at those soon would help takedowns move forward."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1494,
+   "output_tokens": 314
+  }
+ },
+ "a7_2026-06-26_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "normal",
+   "channel": "web",
+   "cites": [
+    "web.alerts",
+    "web.supply",
+    "web.runs_ok",
+    "web.parse_errors"
+   ],
+   "summary": "Nothing needs a person today: the only unusual line is web alerts as a share of the public list (90% against a usual 179%), and it fell because the list rose from 1.4 to 3.3 fake sites a day, not because we raised fewer alerts. Web alerts are steady at 3.0 a day against 2.5, all web runs succeeded and page-reading errors are near their usual level, so with counts this small the drop looks like ordinary variation.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1492,
+   "output_tokens": 451
+  }
+ },
+ "a7_2026-07-03_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.runs_ok",
+    "web.scanned"
+   ],
+   "summary": "Web alerts rose from about 3 to 17 a day because there really were more fake sites: the public list, measured outside our collectors, rose from about 2 to 21 a day, while our scanning stayed normal. Separately, social alerts fell from 39 to about 14 a day on this account only; social collection looks healthy and the small threshold cut should have raised alerts, not lowered them, so that drop is unexplained and worth watching.",
+   "ticket": null,
+   "customer_note": "Over the last three working days we have seen a sharp rise in fake websites using your brand: about 17 web alerts a day, compared with about 3 normally. An independent public list shows a similar rise, so this is a real increase in activity. Takedowns are being confirmed at the usual rate, in about 15 hours. Six alerts across your channels are waiting for your reviewer. Reviewing any web alerts among them first would help us act on those sites sooner."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1592,
+   "output_tokens": 831
+  }
+ },
+ "a7_2026-07-10_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "social",
+   "cites": [
+    "social.alerts",
+    "social.scanned",
+    "social.runs_ok",
+    "social.parse_errors",
+    "social.dismissed"
+   ],
+   "summary": "Social alerts fell from 38.6 to 12.7 a day while the collectors kept scanning close to the usual number of pages (2,380 against 2,652.5) with normal runs and parse errors. The drop shows on this account only and fits the match threshold being raised from 0.62 to 0.85 on 2026-07-08, so we are probably no longer raising alerts we should.",
+   "ticket": {
+    "title": "Card network: social alerts down by two thirds after match threshold raised to 0.85",
+    "steps": [
+     "Open the Card network account, social channel, and compare the last 3 working days before 2026-07-10 with the 20 working days before them.",
+     "Check alerts: 12.7 a day now against 38.6 usually.",
+     "Check collection: 2,380 pages a day scanned against 2,652.5 usually, 99% of runs OK, 1.5% parse errors, so collection looks healthy.",
+     "Check the configuration history: on 2026-07-08 the social match threshold changed from 0.62 to 0.85.",
+     "Re-score the social pages collected since 2026-07-08 at 0.62 and at 0.85, and compare how many alerts each setting raises."
+    ],
+    "expected": "With scanning near its usual level, social alerts should stay near 38.6 a day.",
+    "seen": "Social alerts are at 12.7 a day, about 67% below usual, while pages scanned are only about 10% lower. No other account of the 8 shows this drop, and the dismissal rate was already low (5% usually, 3% now), so the missing alerts are unlikely to be just noise.",
+    "suspected_cause": "Suspected, not confirmed: the match threshold change from 0.62 to 0.85 on 2026-07-08 is filtering out real matches that score between the two values. There is no outside count of fake social profiles, so the re-scoring step is needed to confirm it."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1556,
+   "output_tokens": 666
+  }
+ },
+ "a7_2026-07-27_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.scanned",
+    "web.runs_ok"
+   ],
+   "summary": "Web alerts fell to 4.7 a day from a usual 9.7 because there were fewer fake sites to find: the public list, which is measured outside our collectors, fell to 6.0 a day from 10.9. Our share of that list (78% against a usual 89%) is not flagged as unusual, and page scans and successful runs are at their normal levels, so nothing points to a fault on our side.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1513,
+   "output_tokens": 201
+  }
+ },
+ "a7_2026-08-10_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "ads",
+   "cites": [
+    "ads.parse_errors",
+    "ads.alerts",
+    "ads.scanned",
+    "ads.runs_ok"
+   ],
+   "summary": "Ads alerts fell from about 16.5 to 5.7 a day because our side is failing to read almost half of the ad pages it collects: parse errors rose from 1.15% to 46.7%. Pages are still being collected at a normal rate, and all 8 accounts show the same two unusual lines today, so this is a shared fault on our side and not a quiet spell for this customer.",
+   "ticket": {
+    "title": "Ads parse errors at 46.7% on all 8 accounts, ads alerts down by about two thirds",
+    "steps": [
+     "Open the Card network account for the morning of 2026-08-10 and select the ads channel.",
+     "Compare ads.parse_errors for the last 3 working days with the 20 before: 46.7% against a usual 1.15%.",
+     "Compare ads.alerts for the same periods: 5.7 a day against a usual 16.5.",
+     "Check that collection itself looks healthy: ads.runs_ok is 99% (usual 99%) and ads.scanned is 797 pages a day (usual 675.5).",
+     "Check the other accounts: all 8 of 8 show ads.parse_errors and ads.alerts as unusual today.",
+     "Pull a sample of ads pages that failed to parse and compare them with pages that parsed correctly before the rise."
+    ],
+    "expected": "Ads parse errors near 1.15% and about 16.5 ads alerts a day, with around 675 or more pages scanned a day.",
+    "seen": "Ads parse errors at 46.7% and 5.7 ads alerts a day, although runs succeed 99% of the time and 797 pages a day are scanned. Web and social parse errors are normal at 1.7% and 1.8%.",
+    "suspected_cause": "Suspected, not confirmed: the layout or format of the ad pages changed at the source and our shared ads parser no longer reads many of them. No configuration changes are recorded for this account in the last 5 days, so a settings change is less likely. An unrecorded change to the parser on our side should also be ruled out."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1523,
+   "output_tokens": 713
+  }
+ },
+ "a7_2026-08-18_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.caught",
+    "web.alerts",
+    "web.scanned",
+    "web.runs_ok"
+   ],
+   "summary": "Web alerts fell from about 5.5 to 2.3 a day because there were fewer fake sites to find: the public list, which is measured outside our own collectors, fell from 5.4 to 2.3 a day. We still caught about as many as the list shows (100%, usually 103%), and our web collectors ran and scanned pages at normal levels, so nothing points to a fault on our side.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1518,
+   "output_tokens": 199
+  }
+ },
+ "a7_2026-08-25_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.runs_ok"
+   ],
+   "summary": "More fake sites of this brand are really appearing: the outside public list rose from 4.2 to 9.3 a day, and our web alerts rose with it from 4.4 to 7.3 a day, though that rise alone is still within the normal range. Our web collectors are running normally, our share of the list (79% against a usual 106%) is not flagged as unusual, and 5 of the 8 accounts show the same rise in the public list, so this looks like a wider increase and not a fault on our side.",
+   "ticket": null,
+   "customer_note": "Hello, we are seeing more fake websites using your brand. A public list kept by a national response team shows about 9 a day over the last three working days, up from a usual 4 or so. Our web alerts have risen too, from about 4 to 7 a day, so your reviewer may see more to approve or dismiss. Takedowns are being confirmed at their usual pace, about 13.5 hours. If you know of anything that might be attracting this activity, please tell us."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1493,
+   "output_tokens": 860
+  }
+ },
+ "a7_2026-09-15_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "social",
+   "cites": [
+    "social.runs_ok",
+    "social.scanned",
+    "social.alerts"
+   ],
+   "summary": "Our social collector has stopped working for this account: no runs succeeded in the last 3 working days (usually 99%), so no pages were scanned and no alerts were raised, against about 41 a day normally. Web alerts also fell, but the outside public list of fake sites fell with them, so that drop looks real and is not part of this fault.",
+   "ticket": {
+    "title": "Social collector for Card network: 0% of runs succeeding, no pages scanned",
+    "steps": [
+     "Open the social channel for the Card network account and look at the last 3 working days up to 2026-09-15.",
+     "Check social.runs_ok: it is 0%, against a usual 99%.",
+     "Check social.scanned: it is 0 pages a day, against a usual 2,627.5.",
+     "Check social.alerts: it is 0 a day, against a usual 41.4.",
+     "Compare with the same account's other channels: web runs are 97% successful and ads runs are 100%.",
+     "Compare with the other accounts: only 1 of 8 shows the same unusual line for social runs and pages scanned.",
+     "Pull the social collector's run logs for this account and find the error on the failed runs."
+    ],
+    "expected": "About 99% of social runs succeed, scanning about 2,600 pages a day and raising about 41 alerts a day.",
+    "seen": "0% of social runs succeed, 0 pages are scanned and 0 alerts are raised. Web and ads collectors on the same account are running normally.",
+    "suspected_cause": "Suspected, not confirmed: something specific to this account's social collector, such as an expired login or access token, or a stuck job. Only 1 of 8 accounts shows the failed runs, which points away from a platform-wide outage. No configuration changes were recorded in the last 5 days, so a recent change is not an obvious lead. The run logs should show the actual error."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1559,
+   "output_tokens": 634
+  }
+ },
+ "a7_2026-09-25_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_surge",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.dismissed"
+   ],
+   "summary": "Web alerts rose from 3.5 to 8.3 a day because there are more fake sites to find: the public list, which is measured outside our collectors, rose from 2.8 to 9.0 a day for this brand. Our alerts kept pace at 93% of that list, dismissals stayed low at 4%, and 5 of the 8 accounts show the same rise.",
+   "ticket": null,
+   "customer_note": "We are seeing more fake websites using your brand. Over the last three working days we raised about 8 web alerts a day, compared with a usual 3 to 4. An independent public list shows a similar rise, so this is a real increase in activity. Takedowns are being confirmed at close to the usual rate, in about 15 hours. Seven alerts across your account are waiting for your reviewer; looking at those soon would help us act on them."
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1518,
+   "output_tokens": 318
+  }
+ },
+ "a8_2026-05-08_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.scanned",
+    "web.runs_ok",
+    "web.parse_errors"
+   ],
+   "summary": "Web alerts fell from about 12 a day to 4 because there were fewer fake sites to find: the public list, which is measured outside our collectors, fell from about 13 a day to 2. Our web collectors are running, scanning and reading pages as usual, and we are still raising at least as many alerts as the list shows, so nothing points to a fault on our side.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1524,
+   "output_tokens": 196
+  }
+ },
+ "a8_2026-05-15_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.caught",
+    "web.scanned",
+    "web.runs_ok",
+    "web.parse_errors"
+   ],
+   "summary": "Web alerts fell from 8.6 to 1.7 a day because there were fewer fake sites to find: the outside public list, which does not depend on our collectors, fell from 8.9 to 0.3 a day. Our web collectors ran normally, with scans, run success and parse errors all near their usual levels, and we still raised more alerts than the list shows, so nothing suggests we are missing sites.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1516,
+   "output_tokens": 211
+  }
+ },
+ "a8_2026-05-29_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "real_quiet",
+   "channel": "web",
+   "cites": [
+    "web.supply",
+    "web.alerts",
+    "web.scanned",
+    "web.runs_ok",
+    "web.parse_errors"
+   ],
+   "summary": "Web alerts fell from 4.7 to 1.7 a day because there were fewer fake sites to find: the outside public list also dropped, from 3.6 to 0.3 a day. Our web collectors look healthy, with pages scanned, successful runs and parse errors all close to usual, and 5 of the 8 accounts show the same drop in the public list.",
+   "ticket": null,
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1521,
+   "output_tokens": 193
+  }
+ },
+ "a8_2026-06-05_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "social",
+   "cites": [
+    "social.parse_errors",
+    "social.alerts",
+    "social.scanned",
+    "social.runs_ok"
+   ],
+   "summary": "Social alerts fell from about 45 to 19 a day because our collector can no longer read many of the pages it fetches: parse errors jumped from 1.2% to 40.9%. Runs and pages scanned are normal, and all 8 accounts show the same two unusual lines today, so this is a shared fault on our side and not a quiet spell for this customer.",
+   "ticket": {
+    "title": "Social collector: parse errors at 40.9% and alerts down by more than half, all 8 accounts affected",
+    "steps": [
+     "Open the social channel for Card issuer C on the morning of 2026-06-05 and compare the last 3 working days with the 20 before.",
+     "Check social.parse_errors: 40.9% now against 1.2% usually.",
+     "Check social.alerts: 19.3 a day now against 45.3 usually.",
+     "Check that collection itself looks healthy: social.runs_ok is 99% (usual 99%) and social.scanned is 2840 pages a day (usual 2662).",
+     "Check the other accounts: all 8 of 8 show both social.parse_errors and social.alerts as unusual today.",
+     "Take a sample of social pages that failed to parse in the last 3 working days and run them through the parser, comparing them with pages that parsed correctly before the change."
+    ],
+    "expected": "Social parse errors near 1.2% and about 45 alerts a day, given that the number of pages scanned is normal.",
+    "seen": "Social parse errors at 40.9% and 19.3 alerts a day, while runs succeed and page volume is normal. The same two lines are unusual on all 8 accounts.",
+    "suspected_cause": "Suspected, not confirmed: a social platform changed its page layout or response format and our shared parser no longer reads it. No configuration changes are recorded for this account in the last 5 days, so a settings change here is unlikely. An unrecorded change to the shared parser should also be ruled out."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1525,
+   "output_tokens": 671
+  }
+ },
+ "a8_2026-06-19_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "customer_risk",
+   "channel": "account",
+   "cites": [
+    "customer.waiting",
+    "customer.logins_5d"
+   ],
+   "summary": "The customer's reviewer appears to be falling behind: 26 alerts are waiting on them against a usual 4, and logins are down to 6 in 5 working days from a usual 15, though that drop is not flagged as unusual on its own. Our collectors and alert volumes look normal on all three channels, and no other account shows the same backlog, so this looks like reduced use by this customer rather than a fault on our side.",
+   "ticket": null,
+   "customer_note": "Hi, a heads-up on Card issuer C. They have 26 alerts waiting on their reviewer, against a usual 4, and logged in 6 times in the last 5 working days, against a usual 15. They are still logging in, but less than usual. Our collection and alerting look normal, and we don't know the reason for the change. Could you check in with them, ask whether their reviewer is available or has changed, and see if they need help working through the waiting alerts?"
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1498,
+   "output_tokens": 510
+  }
+ },
+ "a8_2026-06-26_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "customer_risk",
+   "channel": "account",
+   "cites": [
+    "customer.logins_5d",
+    "customer.waiting"
+   ],
+   "summary": "Nobody at Card issuer C has logged in for 5 working days (usually about 15 logins), and 67 alerts are waiting on their reviewer instead of the usual 4. Collection, alerts and takedowns look normal on all three channels, and no other account shows this pattern, so the customer appears to have stopped using the product.",
+   "ticket": null,
+   "customer_note": "Hi, a heads-up on Card issuer C. They have had no logins in the last 5 working days, against a usual 15 or so, and 67 alerts are now waiting on their reviewer, against a usual 4. Our collection, alerts and takedowns look normal, and no other account shows this pattern. We don't know the reason. Could you check in with them, ask whether their reviewer is available or has changed, and see if they need help working through the waiting alerts?"
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1526,
+   "output_tokens": 311
+  }
+ },
+ "a8_2026-08-10_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "ads",
+   "cites": [
+    "ads.parse_errors",
+    "ads.alerts",
+    "ads.scanned",
+    "ads.runs_ok"
+   ],
+   "summary": "Ads alerts fell from 17.8 to 7.7 a day because we can no longer read nearly half of the ad pages we collect: parse errors rose from 1.35% to 45.7%. The collector still runs and scans about as many pages as usual, and all 8 accounts show the same two unusual lines, so the fault is on our side and not specific to this customer.",
+   "ticket": {
+    "title": "Ads parse errors at 45.7% on all 8 accounts, ads alerts down by more than half",
+    "steps": [
+     "Open the ads channel for Card issuer C on the morning of 2026-08-10 and compare the last 3 working days with the 20 before.",
+     "Check that collection looks healthy: ads.runs_ok is 99% (usual 99%) and ads.scanned is 678 pages a day (usual 707).",
+     "Check ads.parse_errors: 45.7% now against 1.35% usually.",
+     "Check ads.alerts: 7.7 a day now against 17.8 usually.",
+     "Repeat for the other accounts: all 8 of 8 show both ads.parse_errors and ads.alerts as unusual today.",
+     "Pull a sample of ad pages that failed to parse and compare them with pages that parsed before the rise."
+    ],
+    "expected": "Ads parse errors near 1.35% and about 17.8 ads alerts a day, given that the number of pages scanned is close to usual.",
+    "seen": "Ads parse errors at 45.7% and 7.7 ads alerts a day, with runs and pages scanned close to usual. The same two lines are unusual on all 8 accounts.",
+    "suspected_cause": "Suspected, not confirmed: the ad source changed its page layout or format and our shared ads parser can no longer read many of the pages. No configuration changes are recorded for this account in the last 5 days, so a change to the parser code itself should also be checked."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1525,
+   "output_tokens": 664
+  }
+ },
+ "a8_2026-09-01_r1": {
+  "stop": "end_turn",
+  "answer": {
+   "verdict": "internal_fault",
+   "channel": "ads",
+   "cites": [
+    "ads.scanned",
+    "ads.alerts"
+   ],
+   "summary": "Ads alerts fell from 16.2 to 7.0 a day because we are scanning far fewer ad pages: 308 a day instead of 711. Both are down about 57%, close to the 61% cut in the ads search list on 2026-08-28 (38 terms to 15), and no other account shows the same drop, so the likely cause is our narrower search, not fewer fake ads.",
+   "ticket": {
+    "title": "Card issuer C: ads scanning down 57% after search terms cut from 38 to 15",
+    "steps": [
+     "Open the ads channel for Card issuer C on the morning of 2026-09-01.",
+     "Compare pages scanned over the last 3 working days with the 20 before: 308 a day against 711.",
+     "Compare ads alerts over the same periods: 7.0 a day against 16.2.",
+     "Check collector health: 99% of runs succeed (usual 99%) and parse errors are 0.9% (usual 1.45%), so the runs finish but cover fewer pages.",
+     "Check the other accounts: only 1 of 8, this one, shows the drop in ads scanning and alerts.",
+     "Compare the ads search terms before and after the 2026-08-28 edit, which shortened the list from 38 to 15.",
+     "Restore the removed terms in a test run and check whether pages scanned return to about 711 a day."
+    ],
+    "expected": "About 711 ad pages scanned and about 16 ads alerts a day, in line with the previous 20 working days.",
+    "seen": "308 ad pages scanned and 7.0 ads alerts a day, with normal run success and parse errors.",
+    "suspected_cause": "Suspected, not confirmed: the 2026-08-28 edit that shortened the ads search list from 38 to 15 terms removed terms we still need. The list was cut by 61% and pages scanned fell by 57%, which fits. Check who made the edit and whether it was intended before restoring the terms in production."
+   },
+   "customer_note": null
+  },
+  "usage": {
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 1436,
+   "input_tokens": 1588,
+   "output_tokens": 911
+  }
+ }
+}
