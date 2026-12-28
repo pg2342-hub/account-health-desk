@@ -39,7 +39,7 @@ def test_every_planted_fault_shows_up_as_unusual():
             assert p["unusual"], (p["account"], p["day"])
 
 
-def test_hidden_fault_is_caught_while_alerts_look_normal():
+def test_fault_is_caught_before_alerts_drop_enough_for_an_alarm():
     p = pick("a4", 5)
     assert "web.alerts" not in p["unusual"] and "web.caught" in p["unusual"]
 

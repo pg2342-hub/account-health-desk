@@ -73,7 +73,7 @@
 
 <h2 id="results">What it got right and wrong</h2>
 <div class="scroll"><table class="t"><thead><tr><th>Run</th><th>Right call</th><th>Broken monitoring missed</th><th>Tickets filed by mistake</th><th>Real cause named</th></tr></thead><tbody><tr><td class='n'>1</td><td>159 of 160</td><td>0 of 28</td><td>0</td><td>28 of 28</td></tr><tr><td class='n'>2</td><td>159 of 160</td><td>0 of 28</td><td>0</td><td>28 of 28</td></tr><tr><td class='n'>3</td><td>159 of 160</td><td>0 of 28</td><td>0</td><td>28 of 28</td></tr></tbody></table></div>
-<p>An alarm on alert counts alone would have gone off 66 times in these 20 mornings. In 42 of them nothing was broken. It would also have stayed silent on 4 of the 28 account mornings when something was.</p>
+<p>An alarm on alert counts alone would have gone off 66 times in these 20 mornings. In 42 of them nothing was broken. The 28 account mornings with broken monitoring come from 14 planted faults, two of which hit all eight accounts. The alarm would also have stayed silent on 4 of those 28 mornings.</p>
 <p>Wrong in at least one run: Online retailer on 2026-07-17. Fake sites jumped fourfold and our alerts rose less, so the desk suspected a fault. The first version of the routing filed that ticket. I changed it, so a gap with no settings change or broken line behind it now goes to a person.</p>
 <h2 id="rules">Where the model earns its place</h2>
 <p>Sorting broken from quiet turned out to be mostly a measuring problem. Once the outside count was in place, a dozen plain if statements got 157 of 160 right. What they cannot do is say which settings change caused a gap, ignore a harmless one, or write the ticket and the note. That is the part Claude does here, on 85 of 160 account mornings, for $0.68 a season.</p>
@@ -81,7 +81,7 @@
 <h2 id="how">How a morning is decided</h2>
 <ol>
 <li><b>Measure.</b> Code compares the last 3 working days with the 20 before, on web, social and ads: alerts, scans, parsing, takedowns, and how often the customer's reviewer shows up.</li>
-<li><b>Check against something outside.</b> Web alerts are compared with a public list of fake sites the desk does not control. If the list fell too, the quiet is real. If it did not, something is being missed, even when the alert count looks normal.</li>
+<li><b>Check against something outside.</b> Web alerts are compared with a public list of fake sites the desk does not control. If the list fell too, the quiet is real. If it did not, something is being missed, even when alerts have not dropped enough to set off an alarm.</li>
 <li><b>Explain.</b> Claude reads only the accounts with a line out of range, says what happened, and writes the ticket or the note.</li>
 <li><b>Route.</b> Code files a ticket only when a line on our side backs it up. Anything a customer or their account owner would read waits for approval. The rest goes to a person or into the log.</li>
 </ol>

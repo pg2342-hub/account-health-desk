@@ -13,8 +13,8 @@ When a brand protection account goes quiet, either the fake sites stopped or the
 | | |
 |---|---|
 | Right call | 159 of 160, the same in all three runs |
-| Broken monitoring missed | 0 of 28 |
-| Tickets filed by mistake | 0 |
+| Broken monitoring missed | 0 of 28 (14 planted faults, two of which hit all 8 accounts) |
+| Tickets | 13 filed, 1 sent to a person for proof, 0 by mistake |
 | Ticket names the real cause | 28 of 28 |
 | Claude cost | $0.68 a season, 85 calls |
 

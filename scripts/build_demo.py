@@ -83,8 +83,8 @@ def main() -> None:
         "MORNINGS": res["mornings"],
         "RUNS": row,
         "ALARM": f"An alarm on alert counts alone would have gone off {alarm['alarms']} times in these {res['mornings']} mornings. "
-        f"In {quiet} of them nothing was broken. It would also have stayed silent on "
-        f"{alarm['faults'] - alarm['were_faults']} of the {alarm['faults']} account mornings when something was.",
+        f"In {quiet} of them nothing was broken. The {alarm['faults']} account mornings with broken monitoring come from 14 planted faults, two of which hit all eight accounts. The alarm would also have stayed silent on "
+        f"{alarm['faults'] - alarm['were_faults']} of those {alarm['faults']} mornings.",
         "WRONG": f"Wrong in at least one run: {listed}. Fake sites jumped fourfold and our alerts rose less, so the desk suspected a fault. "
         "The first version of the routing filed that ticket. I changed it, so a gap with no settings change or broken line behind it now goes to a person."
         if wrong
